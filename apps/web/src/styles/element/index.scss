@@ -1,0 +1,25 @@
+@use "sass:color";
+@use "./custom-var.scss" as *;
+@use "element-plus/theme-chalk/src/index.scss" as *;
+@use "element-plus/theme-chalk/src/dark/css-vars.scss" as *;
+
+// Fix for Dark Mode Primary Color
+// The dark mode built-in styles revert primary color to default Blue.
+// We must override them manually for the dark theme.
+$primary: #a855f7;
+$bg-color: #141414;
+$white: #ffffff;
+
+html.dark {
+  --el-color-primary: #{$primary};
+  
+  // Generating shades consistent with Element Plus dark mode logic
+  // light-x: mix with background color
+  @for $i from 1 through 9 {
+    --el-color-primary-light-#{$i}: #{color.mix($bg-color, $primary, $i * 10%)};
+  }
+  
+  // dark-2: mix with white (to make it brighter/hover state in dark mode?)
+  // Actually Element Plus dark mode logic for 'dark-2' uses white mix.
+  --el-color-primary-dark-2: #{color.mix($white, $primary, 20%)};
+}

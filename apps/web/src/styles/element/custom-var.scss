@@ -1,0 +1,29 @@
+@forward "element-plus/theme-chalk/src/common/var.scss" with (
+  $colors: (
+    "primary": (
+      "base": #a855f7,
+    ),
+    "success": (
+      "base": #10b981,
+    ),
+    "warning": (
+      "base": #f59e0b,
+    ),
+    "danger": (
+      "base": #ef4444,
+    ),
+    "info": (
+      "base": #6b7280,
+    ),
+  ),
+  // Override other variables here if needed
+  // $button-padding-horizontal: (
+  //   "default": 20px
+  // )
+);
+
+// If you want to use dark mode, you might need to override dark mode variables as well
+// or rely on CSS variables which Element Plus uses for dark mode.
+// Element Plus 2.x uses CSS variables for almost everything.
+// The SCSS compilation generates the CSS variables.
+

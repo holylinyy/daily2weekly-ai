@@ -1,0 +1,31 @@
+{
+  "name": "daily2weekly-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm -F @app/web dev",
+    "dev:server": "pnpm -F @app/server dev",
+    "dev": "pnpm run dev:web & pnpm run dev:server",
+    "build:web": "pnpm -F @app/web build",
+    "build:server": "pnpm -F @app/server build",
+    "build": "pnpm build:web && pnpm build:server && node scripts/bundle.js",
+    "start": "pnpm -F @app/server start"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "esbuild": "0.27.1"
+    },
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "vue-demi"
+    ]
+  },
+  "dependencies": {
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}

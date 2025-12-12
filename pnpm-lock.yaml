@@ -1,0 +1,2997 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  esbuild: 0.27.1
+
+importers:
+
+  .: {}
+
+  apps/server:
+    dependencies:
+      '@koa/router':
+        specifier: ^15.0.0
+        version: 15.0.0
+      axios:
+        specifier: ^1.13.2
+        version: 1.13.2
+      dayjs:
+        specifier: ^1.11.19
+        version: 1.11.19
+      dotenv:
+        specifier: ^17.2.3
+        version: 17.2.3
+      koa:
+        specifier: ^3.1.1
+        version: 3.1.1
+      koa-bodyparser:
+        specifier: ^4.4.1
+        version: 4.4.1
+      koa-static:
+        specifier: ^5.0.0
+        version: 5.0.0
+      lowdb:
+        specifier: ^7.0.1
+        version: 7.0.1
+      node-schedule:
+        specifier: ^2.1.1
+        version: 2.1.1
+    devDependencies:
+      '@types/koa':
+        specifier: ^3.0.1
+        version: 3.0.1
+      '@types/koa-bodyparser':
+        specifier: ^4.3.13
+        version: 4.3.13
+      '@types/koa-static':
+        specifier: ^4.0.4
+        version: 4.0.4
+      '@types/koa__cors':
+        specifier: ^5.0.1
+        version: 5.0.1
+      '@types/koa__router':
+        specifier: ^12.0.5
+        version: 12.0.5
+      '@types/node':
+        specifier: ^24.10.2
+        version: 24.10.3
+      '@types/node-schedule':
+        specifier: ^2.1.8
+        version: 2.1.8
+      '@types/validator':
+        specifier: ^13.15.10
+        version: 13.15.10
+      tsx:
+        specifier: ^4.21.0
+        version: 4.21.0
+      typescript:
+        specifier: ~5.9.3
+        version: 5.9.3
+
+  apps/web:
+    dependencies:
+      '@element-plus/icons-vue':
+        specifier: ^2.3.2
+        version: 2.3.2(vue@3.5.25(typescript@5.6.3))
+      dayjs:
+        specifier: ^1.11.19
+        version: 1.11.19
+      element-plus:
+        specifier: ^2.11.9
+        version: 2.11.9(vue@3.5.25(typescript@5.6.3))
+      markdown-it:
+        specifier: ^14.1.0
+        version: 14.1.0
+      vue:
+        specifier: ^3.5.25
+        version: 3.5.25(typescript@5.6.3)
+      vue-router:
+        specifier: ^4.5.0
+        version: 4.6.3(vue@3.5.25(typescript@5.6.3))
+    devDependencies:
+      '@types/markdown-it':
+        specifier: ^14.1.2
+        version: 14.1.2
+      '@unocss/preset-wind4':
+        specifier: ^66.5.10
+        version: 66.5.10
+      '@unocss/reset':
+        specifier: ^66.5.10
+        version: 66.5.10
+      '@vitejs/plugin-vue':
+        specifier: ^5.2.1
+        version: 5.2.4(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))(vue@3.5.25(typescript@5.6.3))
+      sass:
+        specifier: ^1.95.1
+        version: 1.95.1
+      typescript:
+        specifier: ~5.6.3
+        version: 5.6.3
+      unocss:
+        specifier: 66.5.10
+        version: 66.5.10(postcss@8.5.6)(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))
+      unplugin-auto-import:
+        specifier: ^20.3.0
+        version: 20.3.0(@vueuse/core@9.13.0(vue@3.5.25(typescript@5.6.3)))
+      unplugin-vue-components:
+        specifier: ^30.0.0
+        version: 30.0.0(@babel/parser@7.28.5)(vue@3.5.25(typescript@5.6.3))
+      vite:
+        specifier: ^7.2.7
+        version: 7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)
+      vue-tsc:
+        specifier: ^3.1.5
+        version: 3.1.5(typescript@5.6.3)
+
+packages:
+
+  '@antfu/install-pkg@1.1.0':
+    resolution: {integrity: sha1-ePoDa+GmCBtad6XPWfUMd1K2uiY=, tarball: https://registry.npm.wps.cn/@antfu/install-pkg/download/@antfu/install-pkg-1.1.0.tgz}
+
+  '@babel/code-frame@7.27.1':
+    resolution: {integrity: sha1-IA9xXmbVKiOyIalDVTSpHME61b4=, tarball: https://registry.npm.wps.cn/@babel/code-frame/download/@babel/code-frame-7.27.1.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/generator@7.28.5':
+    resolution: {integrity: sha1-cSci1eUPRNB7x6yf6EQ4dC3WEpg=, tarball: https://registry.npm.wps.cn/@babel/generator/download/@babel/generator-7.28.5.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-string-parser@7.27.1':
+    resolution: {integrity: sha1-VNp5YJerGc5n7Z+ItHuy7Ek2doc=, tarball: https://registry.npm.wps.cn/@babel/helper-string-parser/download/@babel/helper-string-parser-7.27.1.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.28.5':
+    resolution: {integrity: sha1-AQtpOPq3y333SqK7wGqlA7j+X7Q=, tarball: https://registry.npm.wps.cn/@babel/helper-validator-identifier/download/@babel/helper-validator-identifier-7.28.5.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/parser@7.27.7':
+    resolution: {integrity: sha1-Fof1KUtFA5wVlzDjucHxskLkJek=, tarball: https://registry.npm.wps.cn/@babel/parser/download/@babel/parser-7.27.7.tgz}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  '@babel/parser@7.28.5':
+    resolution: {integrity: sha1-CwIl7pA2LwMO/WROgDTJlGiJOwg=, tarball: https://registry.npm.wps.cn/@babel/parser/download/@babel/parser-7.28.5.tgz}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  '@babel/template@7.27.2':
+    resolution: {integrity: sha1-+njO7TxOe2Pr9ss55YUvykX2gJ0=, tarball: https://registry.npm.wps.cn/@babel/template/download/@babel/template-7.27.2.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/traverse@7.27.7':
+    resolution: {integrity: sha1-g1XDm+aBg2LqzgWM9/PiWsLsO1U=, tarball: https://registry.npm.wps.cn/@babel/traverse/download/@babel/traverse-7.27.7.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/types@7.28.5':
+    resolution: {integrity: sha1-EPxAX2CJfDXwfoVJPJMse1ygWSs=, tarball: https://registry.npm.wps.cn/@babel/types/download/@babel/types-7.28.5.tgz}
+    engines: {node: '>=6.9.0'}
+
+  '@ctrl/tinycolor@3.6.1':
+    resolution: {integrity: sha1-tsdaVqGUfMkW6gWHctZmosiTLzE=, tarball: https://registry.npm.wps.cn/@ctrl/tinycolor/download/@ctrl/tinycolor-3.6.1.tgz}
+    engines: {node: '>=10'}
+
+  '@element-plus/icons-vue@2.3.2':
+    resolution: {integrity: sha1-fpyyMftziyBW8z4iw6KeIUtTjc8=, tarball: https://registry.npm.wps.cn/@element-plus/icons-vue/download/@element-plus/icons-vue-2.3.2.tgz}
+    peerDependencies:
+      vue: ^3.2.0
+
+  '@floating-ui/core@1.7.3':
+    resolution: {integrity: sha1-Ri1yLwAeI+Rthv0r0NIbdpPMuLc=, tarball: https://registry.npm.wps.cn/@floating-ui/core/download/@floating-ui/core-1.7.3.tgz}
+
+  '@floating-ui/dom@1.7.4':
+    resolution: {integrity: sha1-7mZ1SZmHRcnD4+hGg7kJwx1smnc=, tarball: https://registry.npm.wps.cn/@floating-ui/dom/download/@floating-ui/dom-1.7.4.tgz}
+
+  '@floating-ui/utils@0.2.10':
+    resolution: {integrity: sha1-oqHjgS0UUl9yXQEac+zrQf71vBw=, tarball: https://registry.npm.wps.cn/@floating-ui/utils/download/@floating-ui/utils-0.2.10.tgz}
+
+  '@hapi/bourne@3.0.0':
+    resolution: {integrity: sha1-8R/ffdpi/o4zb6fGZC2QQfMDVtc=, tarball: https://registry.npm.wps.cn/@hapi/bourne/download/@hapi/bourne-3.0.0.tgz}
+
+  '@iconify/types@2.0.0':
+    resolution: {integrity: sha1-qw6epoHWyKEhTzDNdB/jogzFf1c=, tarball: https://registry.npm.wps.cn/@iconify/types/download/@iconify/types-2.0.0.tgz}
+
+  '@iconify/utils@3.1.0':
+    resolution: {integrity: sha1-+0GIKRX5f+5vkaL7uCY+h3LKBDg=, tarball: https://registry.npm.wps.cn/@iconify/utils/download/@iconify/utils-3.1.0.tgz}
+
+  '@jridgewell/gen-mapping@0.3.13':
+    resolution: {integrity: sha1-Y0Khn0Q0dRjJPkOxrGnes8Rlah8=, tarball: https://registry.npm.wps.cn/@jridgewell/gen-mapping/download/@jridgewell/gen-mapping-0.3.13.tgz}
+
+  '@jridgewell/remapping@2.3.5':
+    resolution: {integrity: sha1-N1xHbRlylHhRuh4Vro8SMEdEWqE=, tarball: https://registry.npm.wps.cn/@jridgewell/remapping/download/@jridgewell/remapping-2.3.5.tgz}
+
+  '@jridgewell/resolve-uri@3.1.2':
+    resolution: {integrity: sha1-eg7mAfYPmaIMfHxf8MgDiMEYm9Y=, tarball: https://registry.npm.wps.cn/@jridgewell/resolve-uri/download/@jridgewell/resolve-uri-3.1.2.tgz}
+    engines: {node: '>=6.0.0'}
+
+  '@jridgewell/sourcemap-codec@1.5.5':
+    resolution: {integrity: sha1-aRKwDSxjHA0Vzhp6tXzWV/Ko+Lo=, tarball: https://registry.npm.wps.cn/@jridgewell/sourcemap-codec/download/@jridgewell/sourcemap-codec-1.5.5.tgz}
+
+  '@jridgewell/trace-mapping@0.3.31':
+    resolution: {integrity: sha1-2xXWeByTHzolGj2sOVAcmKYIL9A=, tarball: https://registry.npm.wps.cn/@jridgewell/trace-mapping/download/@jridgewell/trace-mapping-0.3.31.tgz}
+
+  '@koa/router@15.0.0':
+    resolution: {integrity: sha1-A9JV8MBvylSxQ1w1D5c17Ds2Bww=, tarball: https://registry.npm.wps.cn/@koa/router/download/@koa/router-15.0.0.tgz}
+    engines: {node: '>= 20'}
+
+  '@parcel/watcher-android-arm64@2.5.1':
+    resolution: {integrity: sha1-UH+DbX4gQveYx9B60Zw1RvmEisE=, tarball: https://registry.npm.wps.cn/@parcel/watcher-android-arm64/download/@parcel/watcher-android-arm64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@parcel/watcher-darwin-arm64@2.5.1':
+    resolution: {integrity: sha1-PSbc443mWQ73nEfsLFV5PAatT2c=, tarball: https://registry.npm.wps.cn/@parcel/watcher-darwin-arm64/download/@parcel/watcher-darwin-arm64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@parcel/watcher-darwin-x64@2.5.1':
+    resolution: {integrity: sha1-mfOvOGkGnM93Tk3fzPfmT9IxHvg=, tarball: https://registry.npm.wps.cn/@parcel/watcher-darwin-x64/download/@parcel/watcher-darwin-x64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@parcel/watcher-freebsd-x64@2.5.1':
+    resolution: {integrity: sha1-FNaFd0Gp9R3+UdWwi3yK/bxzrZs=, tarball: https://registry.npm.wps.cn/@parcel/watcher-freebsd-x64/download/@parcel/watcher-freebsd-x64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@parcel/watcher-linux-arm-glibc@2.5.1':
+    resolution: {integrity: sha1-Q8MkbWiSOB20c7tPZjIprSC2CaE=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-arm-glibc/download/@parcel/watcher-linux-arm-glibc-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-arm-musl@2.5.1':
+    resolution: {integrity: sha1-ZjdQ9wkLtieNIhDeZD64o/eA0I4=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-arm-musl/download/@parcel/watcher-linux-arm-musl-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-linux-arm64-glibc@2.5.1':
+    resolution: {integrity: sha1-umDh9Wl39+R81+Ma1l0V/cvQfjA=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-arm64-glibc/download/@parcel/watcher-linux-arm64-glibc-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-arm64-musl@2.5.1':
+    resolution: {integrity: sha1-9/vN/y8ExSb5bqwB+XQZpqmYVdI=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-arm64-musl/download/@parcel/watcher-linux-arm64-musl-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-linux-x64-glibc@2.5.1':
+    resolution: {integrity: sha1-TS6g9jPrGRfYPUgzks5hgbapLk4=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-x64-glibc/download/@parcel/watcher-linux-x64-glibc-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-x64-musl@2.5.1':
+    resolution: {integrity: sha1-J3s0awXbVPVWVzAd13vfmdY2Bu4=, tarball: https://registry.npm.wps.cn/@parcel/watcher-linux-x64-musl/download/@parcel/watcher-linux-x64-musl-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-win32-arm64@2.5.1':
+    resolution: {integrity: sha1-fp4ComeE1HUD3h0Q6Oq2zOtSQkM=, tarball: https://registry.npm.wps.cn/@parcel/watcher-win32-arm64/download/@parcel/watcher-win32-arm64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@parcel/watcher-win32-ia32@2.5.1':
+    resolution: {integrity: sha1-LQ+U+lmoc83FhL9/ax3GKN35duY=, tarball: https://registry.npm.wps.cn/@parcel/watcher-win32-ia32/download/@parcel/watcher-win32-ia32-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@parcel/watcher-win32-x64@2.5.1':
+    resolution: {integrity: sha1-rlJpMllmS6byIo+mHX7kS2TqCUc=, tarball: https://registry.npm.wps.cn/@parcel/watcher-win32-x64/download/@parcel/watcher-win32-x64-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [win32]
+
+  '@parcel/watcher@2.5.1':
+    resolution: {integrity: sha1-NCUHqc+q8XJHmogjCd7x6ZH7EgA=, tarball: https://registry.npm.wps.cn/@parcel/watcher/download/@parcel/watcher-2.5.1.tgz}
+    engines: {node: '>= 10.0.0'}
+
+  '@polka/url@1.0.0-next.29':
+    resolution: {integrity: sha1-WkAQmhq1+E1v2PySixnzZ8vn57E=, tarball: https://registry.npm.wps.cn/@polka/url/download/@polka/url-1.0.0-next.29.tgz}
+
+  '@quansync/fs@0.1.6':
+    resolution: {integrity: sha1-U69sNJ2ftHi7QLUy4BBRjxuI7Jw=, tarball: https://registry.npm.wps.cn/@quansync/fs/download/@quansync/fs-0.1.6.tgz}
+
+  '@rollup/rollup-android-arm-eabi@4.53.3':
+    resolution: {integrity: sha1-fkeLZhgMUzBCndFhv4Ta1mtZyOs=, tarball: https://registry.npm.wps.cn/@rollup/rollup-android-arm-eabi/download/@rollup/rollup-android-arm-eabi-4.53.3.tgz}
+    cpu: [arm]
+    os: [android]
+
+  '@rollup/rollup-android-arm64@4.53.3':
+    resolution: {integrity: sha1-KwJVEMU6Xjli0+2t6R+6k2jJ1xw=, tarball: https://registry.npm.wps.cn/@rollup/rollup-android-arm64/download/@rollup/rollup-android-arm64-4.53.3.tgz}
+    cpu: [arm64]
+    os: [android]
+
+  '@rollup/rollup-darwin-arm64@4.53.3':
+    resolution: {integrity: sha1-NXfDivaMzzTAPoT0dr/VJqvKEKA=, tarball: https://registry.npm.wps.cn/@rollup/rollup-darwin-arm64/download/@rollup/rollup-darwin-arm64-4.53.3.tgz}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rollup/rollup-darwin-x64@4.53.3':
+    resolution: {integrity: sha1-K/XyUgofO1UXI9J0uWabpbde1pw=, tarball: https://registry.npm.wps.cn/@rollup/rollup-darwin-x64/download/@rollup/rollup-darwin-x64-4.53.3.tgz}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rollup/rollup-freebsd-arm64@4.53.3':
+    resolution: {integrity: sha1-S7nMgCUlZMFY78BxAVPHFjPxknw=, tarball: https://registry.npm.wps.cn/@rollup/rollup-freebsd-arm64/download/@rollup/rollup-freebsd-arm64-4.53.3.tgz}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@rollup/rollup-freebsd-x64@4.53.3':
+    resolution: {integrity: sha1-IwEokJTUlBWjgM+UIhmunYsSdEA=, tarball: https://registry.npm.wps.cn/@rollup/rollup-freebsd-x64/download/@rollup/rollup-freebsd-x64-4.53.3.tgz}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@rollup/rollup-linux-arm-gnueabihf@4.53.3':
+    resolution: {integrity: sha1-HQPXdvIGXgn8FB330UNHbpSsyog=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-arm-gnueabihf/download/@rollup/rollup-linux-arm-gnueabihf-4.53.3.tgz}
+    cpu: [arm]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-arm-musleabihf@4.53.3':
+    resolution: {integrity: sha1-hiPeDgQLL9UqVBxgJogij1H5ZwE=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-arm-musleabihf/download/@rollup/rollup-linux-arm-musleabihf-4.53.3.tgz}
+    cpu: [arm]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-linux-arm64-gnu@4.53.3':
+    resolution: {integrity: sha1-zi0ZmbwWYneTXd4DAc3j3QQX+24=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-arm64-gnu/download/@rollup/rollup-linux-arm64-gnu-4.53.3.tgz}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-arm64-musl@4.53.3':
+    resolution: {integrity: sha1-iMJSN3hETalSZRoiGQJkFlZKSJk=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-arm64-musl/download/@rollup/rollup-linux-arm64-musl-4.53.3.tgz}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-linux-ppc64-gnu@4.53.3':
+    resolution: {integrity: sha1-qjONPv/UFoogpQI4NKdLosMIEpM=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-ppc64-gnu/download/@rollup/rollup-linux-ppc64-gnu-4.53.3.tgz}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-riscv64-gnu@4.53.3':
+    resolution: {integrity: sha1-FrpYL59s/1gRmqJCeCIJsVV6FQg=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-riscv64-gnu/download/@rollup/rollup-linux-riscv64-gnu-4.53.3.tgz}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-riscv64-musl@4.53.3':
+    resolution: {integrity: sha1-5ASnfr1jeEg4iLgGTHA62wETQKs=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-riscv64-musl/download/@rollup/rollup-linux-riscv64-musl-4.53.3.tgz}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-linux-s390x-gnu@4.53.3':
+    resolution: {integrity: sha1-kq1S0wYifFa+xD2WrSFkSVQ3/+Y=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-s390x-gnu/download/@rollup/rollup-linux-s390x-gnu-4.53.3.tgz}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-x64-gnu@4.53.3':
+    resolution: {integrity: sha1-/Q3qO7mqB+cINXnyXhwihaRsufo=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-x64-gnu/download/@rollup/rollup-linux-x64-gnu-4.53.3.tgz}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-x64-musl@4.53.3':
+    resolution: {integrity: sha1-N6PvsJ8Y1VX4r8SQ4fBESIXeiVE=, tarball: https://registry.npm.wps.cn/@rollup/rollup-linux-x64-musl/download/@rollup/rollup-linux-x64-musl-4.53.3.tgz}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-openharmony-arm64@4.53.3':
+    resolution: {integrity: sha1-xIm+yfT4Mg1CybMkzKIgyQCRwfc=, tarball: https://registry.npm.wps.cn/@rollup/rollup-openharmony-arm64/download/@rollup/rollup-openharmony-arm64-4.53.3.tgz}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@rollup/rollup-win32-arm64-msvc@4.53.3':
+    resolution: {integrity: sha1-FSgytfedwi0WBvrD25Rig2AbcIA=, tarball: https://registry.npm.wps.cn/@rollup/rollup-win32-arm64-msvc/download/@rollup/rollup-win32-arm64-msvc-4.53.3.tgz}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rollup/rollup-win32-ia32-msvc@4.53.3':
+    resolution: {integrity: sha1-VNkbK7O/Pp8w0ytyBlpOUrOhcqU=, tarball: https://registry.npm.wps.cn/@rollup/rollup-win32-ia32-msvc/download/@rollup/rollup-win32-ia32-msvc-4.53.3.tgz}
+    cpu: [ia32]
+    os: [win32]
+
+  '@rollup/rollup-win32-x64-gnu@4.53.3':
+    resolution: {integrity: sha1-353wPmGgA4c+/sjezSA05/E1xx4=, tarball: https://registry.npm.wps.cn/@rollup/rollup-win32-x64-gnu/download/@rollup/rollup-win32-x64-gnu-4.53.3.tgz}
+    cpu: [x64]
+    os: [win32]
+
+  '@rollup/rollup-win32-x64-msvc@4.53.3':
+    resolution: {integrity: sha1-OK6E9MBCJsHVajsXKW7x4EYOzf4=, tarball: https://registry.npm.wps.cn/@rollup/rollup-win32-x64-msvc/download/@rollup/rollup-win32-x64-msvc-4.53.3.tgz}
+    cpu: [x64]
+    os: [win32]
+
+  '@sxzz/popperjs-es@2.11.7':
+    resolution: {integrity: sha1-p/aeNmXT2psRX55xZx2uG5fhNnE=, tarball: https://registry.npm.wps.cn/@sxzz/popperjs-es/download/@sxzz/popperjs-es-2.11.7.tgz}
+
+  '@types/accepts@1.3.7':
+    resolution: {integrity: sha1-O5ixiJ0rI4ZgTCu75i5PtR6VsmU=, tarball: https://registry.npm.wps.cn/@types/accepts/download/@types/accepts-1.3.7.tgz}
+
+  '@types/body-parser@1.19.6':
+    resolution: {integrity: sha1-GFm+u4/X2smRikXVTBlxq4ta9HQ=, tarball: https://registry.npm.wps.cn/@types/body-parser/download/@types/body-parser-1.19.6.tgz}
+
+  '@types/connect@3.4.38':
+    resolution: {integrity: sha1-W6fzvE+73q/43e2VLl/yzFP42Fg=, tarball: https://registry.npm.wps.cn/@types/connect/download/@types/connect-3.4.38.tgz}
+
+  '@types/content-disposition@0.5.9':
+    resolution: {integrity: sha1-AMoUk5Qyhp3oKaTM9v04D6kYF1A=, tarball: https://registry.npm.wps.cn/@types/content-disposition/download/@types/content-disposition-0.5.9.tgz}
+
+  '@types/cookies@0.9.2':
+    resolution: {integrity: sha1-zN+G14Ly3qNFMd0yczolvkgXfNQ=, tarball: https://registry.npm.wps.cn/@types/cookies/download/@types/cookies-0.9.2.tgz}
+
+  '@types/estree@1.0.8':
+    resolution: {integrity: sha1-lYuRyZGxhnztMYvt6g4hXuBQcm4=, tarball: https://registry.npm.wps.cn/@types/estree/download/@types/estree-1.0.8.tgz}
+
+  '@types/express-serve-static-core@5.1.0':
+    resolution: {integrity: sha1-dPR1VbPYBLVMtwMOb5qgx0hc/Fs=, tarball: https://registry.npm.wps.cn/@types/express-serve-static-core/download/@types/express-serve-static-core-5.1.0.tgz}
+
+  '@types/express@5.0.6':
+    resolution: {integrity: sha1-LXJLLJkNy4yERAY/NYCpA/bVAMw=, tarball: https://registry.npm.wps.cn/@types/express/download/@types/express-5.0.6.tgz}
+
+  '@types/http-assert@1.5.6':
+    resolution: {integrity: sha1-trZXw4ojUNIc4hMTnzOwOytfpDE=, tarball: https://registry.npm.wps.cn/@types/http-assert/download/@types/http-assert-1.5.6.tgz}
+
+  '@types/http-errors@2.0.5':
+    resolution: {integrity: sha1-W3SasrFroRNCP+saZKldzTA5hHI=, tarball: https://registry.npm.wps.cn/@types/http-errors/download/@types/http-errors-2.0.5.tgz}
+
+  '@types/keygrip@1.0.6':
+    resolution: {integrity: sha1-F0lTUYGiqbAqwEp5dVCoeHNFt0A=, tarball: https://registry.npm.wps.cn/@types/keygrip/download/@types/keygrip-1.0.6.tgz}
+
+  '@types/koa-bodyparser@4.3.13':
+    resolution: {integrity: sha1-j2cviSib0Gop4jqS8wioRmRMtZg=, tarball: https://registry.npm.wps.cn/@types/koa-bodyparser/download/@types/koa-bodyparser-4.3.13.tgz}
+
+  '@types/koa-compose@3.2.9':
+    resolution: {integrity: sha1-bvuUXuVXO+D07dtyii9oJvej85U=, tarball: https://registry.npm.wps.cn/@types/koa-compose/download/@types/koa-compose-3.2.9.tgz}
+
+  '@types/koa-send@4.1.6':
+    resolution: {integrity: sha1-FdkOlePMzmaaFbajxWw6ZQoWfOo=, tarball: https://registry.npm.wps.cn/@types/koa-send/download/@types/koa-send-4.1.6.tgz}
+
+  '@types/koa-static@4.0.4':
+    resolution: {integrity: sha1-zm8qXRTMfvGfm/bujk8+rfzHcyM=, tarball: https://registry.npm.wps.cn/@types/koa-static/download/@types/koa-static-4.0.4.tgz}
+
+  '@types/koa@3.0.1':
+    resolution: {integrity: sha1-LJrOIOyzPQz4TWNJKvIxGF6yrvo=, tarball: https://registry.npm.wps.cn/@types/koa/download/@types/koa-3.0.1.tgz}
+
+  '@types/koa__cors@5.0.1':
+    resolution: {integrity: sha1-3eYx9+oKYpRvz0/JdGRpSDXAqq0=, tarball: https://registry.npm.wps.cn/@types/koa__cors/download/@types/koa__cors-5.0.1.tgz}
+
+  '@types/koa__router@12.0.5':
+    resolution: {integrity: sha1-Tqq3z2UL6ikq4CeH2eHmt3ox8ZE=, tarball: https://registry.npm.wps.cn/@types/koa__router/download/@types/koa__router-12.0.5.tgz}
+
+  '@types/linkify-it@5.0.0':
+    resolution: {integrity: sha1-IUEwAZcxBs2hw6m5Hu3UzNVGnXY=, tarball: https://registry.npm.wps.cn/@types/linkify-it/download/@types/linkify-it-5.0.0.tgz}
+
+  '@types/lodash-es@4.17.12':
+    resolution: {integrity: sha1-ZfbR5fgFOap8+/yWLeXe8M9PNBs=, tarball: https://registry.npm.wps.cn/@types/lodash-es/download/@types/lodash-es-4.17.12.tgz}
+
+  '@types/lodash@4.17.21':
+    resolution: {integrity: sha1-uAaDFUPWlrFPgRLbYA6p06HfbqQ=, tarball: https://registry.npm.wps.cn/@types/lodash/download/@types/lodash-4.17.21.tgz}
+
+  '@types/markdown-it@14.1.2':
+    resolution: {integrity: sha1-V/JTKggABn2bk081IUKaLov7TGE=, tarball: https://registry.npm.wps.cn/@types/markdown-it/download/@types/markdown-it-14.1.2.tgz}
+
+  '@types/mdurl@2.0.0':
+    resolution: {integrity: sha1-1Dh4tbICImghY65viXsgRHIzvf0=, tarball: https://registry.npm.wps.cn/@types/mdurl/download/@types/mdurl-2.0.0.tgz}
+
+  '@types/node-schedule@2.1.8':
+    resolution: {integrity: sha1-E45zyTATNdBE8zAV0TQqYC2EmuQ=, tarball: https://registry.npm.wps.cn/@types/node-schedule/download/@types/node-schedule-2.1.8.tgz}
+
+  '@types/node@24.10.3':
+    resolution: {integrity: sha1-4L3ntr+iNC6IvxWNF33BEOYIUg4=, tarball: https://registry.npm.wps.cn/@types/node/download/@types/node-24.10.3.tgz}
+
+  '@types/qs@6.14.0':
+    resolution: {integrity: sha1-2LYM7PYvLbD7aOXgBgd7kXi4XeU=, tarball: https://registry.npm.wps.cn/@types/qs/download/@types/qs-6.14.0.tgz}
+
+  '@types/range-parser@1.2.7':
+    resolution: {integrity: sha1-UK5DU+qt3AQEQnmBL1LIxlhX28s=, tarball: https://registry.npm.wps.cn/@types/range-parser/download/@types/range-parser-1.2.7.tgz}
+
+  '@types/send@1.2.1':
+    resolution: {integrity: sha1-anhORVQ8GMd0wEm/9tPbrwRcnHQ=, tarball: https://registry.npm.wps.cn/@types/send/download/@types/send-1.2.1.tgz}
+
+  '@types/serve-static@2.2.0':
+    resolution: {integrity: sha1-1KRHUD6tDRZxEy0atr1YuAXY3mo=, tarball: https://registry.npm.wps.cn/@types/serve-static/download/@types/serve-static-2.2.0.tgz}
+
+  '@types/validator@13.15.10':
+    resolution: {integrity: sha1-dCt37DTVhVS5SnahTO8w1Z48Frk=, tarball: https://registry.npm.wps.cn/@types/validator/download/@types/validator-13.15.10.tgz}
+
+  '@types/web-bluetooth@0.0.16':
+    resolution: {integrity: sha1-HRKHOo5JVnNx8qdf4+f37cpmYtg=, tarball: https://registry.npm.wps.cn/@types/web-bluetooth/download/@types/web-bluetooth-0.0.16.tgz}
+
+  '@unocss/astro@66.5.10':
+    resolution: {integrity: sha1-+XFOxDEdpEiPT+37PmEoEmeHzM8=, tarball: https://registry.npm.wps.cn/@unocss/astro/download/@unocss/astro-66.5.10.tgz}
+    peerDependencies:
+      vite: ^2.9.0 || ^3.0.0-0 || ^4.0.0 || ^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0
+    peerDependenciesMeta:
+      vite:
+        optional: true
+
+  '@unocss/cli@66.5.10':
+    resolution: {integrity: sha1-8kCpYAp5Y8K1wIUDxqqIzHhzXxs=, tarball: https://registry.npm.wps.cn/@unocss/cli/download/@unocss/cli-66.5.10.tgz}
+    engines: {node: '>=14'}
+    hasBin: true
+
+  '@unocss/config@66.5.10':
+    resolution: {integrity: sha1-AsEqIC4ib5dHll9X97dS27ksb34=, tarball: https://registry.npm.wps.cn/@unocss/config/download/@unocss/config-66.5.10.tgz}
+    engines: {node: '>=14'}
+
+  '@unocss/core@66.5.10':
+    resolution: {integrity: sha1-tMnHP+wvaAROALobRXuH0FOHg7M=, tarball: https://registry.npm.wps.cn/@unocss/core/download/@unocss/core-66.5.10.tgz}
+
+  '@unocss/extractor-arbitrary-variants@66.5.10':
+    resolution: {integrity: sha1-gimR4bh2ys/6cLC8J08uZk9f1nE=, tarball: https://registry.npm.wps.cn/@unocss/extractor-arbitrary-variants/download/@unocss/extractor-arbitrary-variants-66.5.10.tgz}
+
+  '@unocss/inspector@66.5.10':
+    resolution: {integrity: sha1-NkYdJQI2JPOMccNTxZcLoDinW0o=, tarball: https://registry.npm.wps.cn/@unocss/inspector/download/@unocss/inspector-66.5.10.tgz}
+
+  '@unocss/postcss@66.5.10':
+    resolution: {integrity: sha1-JUdEEZeJU/CqmDMfVkx49B7DcJI=, tarball: https://registry.npm.wps.cn/@unocss/postcss/download/@unocss/postcss-66.5.10.tgz}
+    engines: {node: '>=14'}
+    peerDependencies:
+      postcss: ^8.4.21
+
+  '@unocss/preset-attributify@66.5.10':
+    resolution: {integrity: sha1-E3TOLHpfBXW0ypEiNpMuyU+RoSk=, tarball: https://registry.npm.wps.cn/@unocss/preset-attributify/download/@unocss/preset-attributify-66.5.10.tgz}
+
+  '@unocss/preset-icons@66.5.10':
+    resolution: {integrity: sha1-nAue4cw/jiEfCduCqXlzBggo+Tw=, tarball: https://registry.npm.wps.cn/@unocss/preset-icons/download/@unocss/preset-icons-66.5.10.tgz}
+
+  '@unocss/preset-mini@66.5.10':
+    resolution: {integrity: sha1-MN+yo5/OIg3A/U6S7OqJUQFDObU=, tarball: https://registry.npm.wps.cn/@unocss/preset-mini/download/@unocss/preset-mini-66.5.10.tgz}
+
+  '@unocss/preset-tagify@66.5.10':
+    resolution: {integrity: sha1-XQL7SM16lfyAB+zOslGbqeEYWmc=, tarball: https://registry.npm.wps.cn/@unocss/preset-tagify/download/@unocss/preset-tagify-66.5.10.tgz}
+
+  '@unocss/preset-typography@66.5.10':
+    resolution: {integrity: sha1-iEHhL/4wAX6cyRRo6Z5IPUU9FvY=, tarball: https://registry.npm.wps.cn/@unocss/preset-typography/download/@unocss/preset-typography-66.5.10.tgz}
+
+  '@unocss/preset-uno@66.5.10':
+    resolution: {integrity: sha1-Yq0gP0W+HqfRwYeemdcfJCR8v1g=, tarball: https://registry.npm.wps.cn/@unocss/preset-uno/download/@unocss/preset-uno-66.5.10.tgz}
+
+  '@unocss/preset-web-fonts@66.5.10':
+    resolution: {integrity: sha1-1hhTGqhoGHdalUJ3kpvm4rYoagw=, tarball: https://registry.npm.wps.cn/@unocss/preset-web-fonts/download/@unocss/preset-web-fonts-66.5.10.tgz}
+
+  '@unocss/preset-wind3@66.5.10':
+    resolution: {integrity: sha1-v0C4bKg8ENJ/03NYjKyB/7/2Ikw=, tarball: https://registry.npm.wps.cn/@unocss/preset-wind3/download/@unocss/preset-wind3-66.5.10.tgz}
+
+  '@unocss/preset-wind4@66.5.10':
+    resolution: {integrity: sha1-C6r4J0bHgz/8XB1us57HDOoGkyw=, tarball: https://registry.npm.wps.cn/@unocss/preset-wind4/download/@unocss/preset-wind4-66.5.10.tgz}
+
+  '@unocss/preset-wind@66.5.10':
+    resolution: {integrity: sha1-tKCwsN42V9PAcKN1nKu3Y+2gG3E=, tarball: https://registry.npm.wps.cn/@unocss/preset-wind/download/@unocss/preset-wind-66.5.10.tgz}
+
+  '@unocss/reset@66.5.10':
+    resolution: {integrity: sha1-4T3BPMqsMrlPDZH3Fu4WQHNieNU=, tarball: https://registry.npm.wps.cn/@unocss/reset/download/@unocss/reset-66.5.10.tgz}
+
+  '@unocss/rule-utils@66.5.10':
+    resolution: {integrity: sha1-TdPNaBIa69f3s3CSorz6aQl2KEM=, tarball: https://registry.npm.wps.cn/@unocss/rule-utils/download/@unocss/rule-utils-66.5.10.tgz}
+    engines: {node: '>=14'}
+
+  '@unocss/transformer-attributify-jsx@66.5.10':
+    resolution: {integrity: sha1-Ckm+s7QUjZGG8d6/JvnzW/SrS5E=, tarball: https://registry.npm.wps.cn/@unocss/transformer-attributify-jsx/download/@unocss/transformer-attributify-jsx-66.5.10.tgz}
+
+  '@unocss/transformer-compile-class@66.5.10':
+    resolution: {integrity: sha1-acHVksDs8rAeYdkJa3/RArm+p2s=, tarball: https://registry.npm.wps.cn/@unocss/transformer-compile-class/download/@unocss/transformer-compile-class-66.5.10.tgz}
+
+  '@unocss/transformer-directives@66.5.10':
+    resolution: {integrity: sha1-dlDIzDodKBDTQZTkAa7ty4binGs=, tarball: https://registry.npm.wps.cn/@unocss/transformer-directives/download/@unocss/transformer-directives-66.5.10.tgz}
+
+  '@unocss/transformer-variant-group@66.5.10':
+    resolution: {integrity: sha1-h5PzZDOS4YuYvdgeO+VqGbQHJ18=, tarball: https://registry.npm.wps.cn/@unocss/transformer-variant-group/download/@unocss/transformer-variant-group-66.5.10.tgz}
+
+  '@unocss/vite@66.5.10':
+    resolution: {integrity: sha1-HWewERe1wrWQ3Kwy7FNJPO+xF1c=, tarball: https://registry.npm.wps.cn/@unocss/vite/download/@unocss/vite-66.5.10.tgz}
+    peerDependencies:
+      vite: ^2.9.0 || ^3.0.0-0 || ^4.0.0 || ^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0
+
+  '@vitejs/plugin-vue@5.2.4':
+    resolution: {integrity: sha1-nopRLrF0v8KjM7qVm7+d5CjYmtg=, tarball: https://registry.npm.wps.cn/@vitejs/plugin-vue/download/@vitejs/plugin-vue-5.2.4.tgz}
+    engines: {node: ^18.0.0 || >=20.0.0}
+    peerDependencies:
+      vite: ^5.0.0 || ^6.0.0
+      vue: ^3.2.25
+
+  '@volar/language-core@2.4.23':
+    resolution: {integrity: sha1-3rbbxf26+pu3umkfxZyxls24VtM=, tarball: https://registry.npm.wps.cn/@volar/language-core/download/@volar/language-core-2.4.23.tgz}
+
+  '@volar/source-map@2.4.23':
+    resolution: {integrity: sha1-1HbhGjpmnYmFil6ziwI0K+ObDkQ=, tarball: https://registry.npm.wps.cn/@volar/source-map/download/@volar/source-map-2.4.23.tgz}
+
+  '@volar/typescript@2.4.23':
+    resolution: {integrity: sha1-ubEU6gGtCtl3E57doCOf2v2yGtc=, tarball: https://registry.npm.wps.cn/@volar/typescript/download/@volar/typescript-2.4.23.tgz}
+
+  '@vue/compiler-core@3.5.25':
+    resolution: {integrity: sha1-f/tljXkZNIuq2MSR61uUjujkQQg=, tarball: https://registry.npm.wps.cn/@vue/compiler-core/download/@vue/compiler-core-3.5.25.tgz}
+
+  '@vue/compiler-dom@3.5.25':
+    resolution: {integrity: sha1-3XmawkdM2lQwMDkxC4mU8M+0CVc=, tarball: https://registry.npm.wps.cn/@vue/compiler-dom/download/@vue/compiler-dom-3.5.25.tgz}
+
+  '@vue/compiler-sfc@3.5.25':
+    resolution: {integrity: sha1-MDd5IMOGnDuzIRGqSu+tU5IYMa0=, tarball: https://registry.npm.wps.cn/@vue/compiler-sfc/download/@vue/compiler-sfc-3.5.25.tgz}
+
+  '@vue/compiler-ssr@3.5.25':
+    resolution: {integrity: sha1-Ud2JuIoeBE0b6rFYyRoplj0o65Y=, tarball: https://registry.npm.wps.cn/@vue/compiler-ssr/download/@vue/compiler-ssr-3.5.25.tgz}
+
+  '@vue/devtools-api@6.6.4':
+    resolution: {integrity: sha1-y+l/4BYrNl7cHbqA4XP5BJJTU0M=, tarball: https://registry.npm.wps.cn/@vue/devtools-api/download/@vue/devtools-api-6.6.4.tgz}
+
+  '@vue/language-core@3.1.5':
+    resolution: {integrity: sha1-p3RG0il3MiW7W1MveVxIV6d8wuY=, tarball: https://registry.npm.wps.cn/@vue/language-core/download/@vue/language-core-3.1.5.tgz}
+    peerDependencies:
+      typescript: '*'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
+  '@vue/reactivity@3.5.25':
+    resolution: {integrity: sha1-JCD6AgItqzNzAzyVWAK5zatUNa0=, tarball: https://registry.npm.wps.cn/@vue/reactivity/download/@vue/reactivity-3.5.25.tgz}
+
+  '@vue/runtime-core@3.5.25':
+    resolution: {integrity: sha1-XlJNsgG0GdtvCR20QEUv5OSe/e4=, tarball: https://registry.npm.wps.cn/@vue/runtime-core/download/@vue/runtime-core-3.5.25.tgz}
+
+  '@vue/runtime-dom@3.5.25':
+    resolution: {integrity: sha1-69mBXznucP4yaYxhXMCb2mBOTgY=, tarball: https://registry.npm.wps.cn/@vue/runtime-dom/download/@vue/runtime-dom-3.5.25.tgz}
+
+  '@vue/server-renderer@3.5.25':
+    resolution: {integrity: sha1-ymesk8uE3Tw7wvicBGoYqwT3zJY=, tarball: https://registry.npm.wps.cn/@vue/server-renderer/download/@vue/server-renderer-3.5.25.tgz}
+    peerDependencies:
+      vue: 3.5.25
+
+  '@vue/shared@3.5.25':
+    resolution: {integrity: sha1-Ie3P8TOloE9yxOTGFCJglj/lr74=, tarball: https://registry.npm.wps.cn/@vue/shared/download/@vue/shared-3.5.25.tgz}
+
+  '@vueuse/core@9.13.0':
+    resolution: {integrity: sha1-L2nmbRkFweTuvCSaAXWc+I6gDPQ=, tarball: https://registry.npm.wps.cn/@vueuse/core/download/@vueuse/core-9.13.0.tgz}
+
+  '@vueuse/metadata@9.13.0':
+    resolution: {integrity: sha1-vCWmza0bGpPDbOMBkRJNplIFOf8=, tarball: https://registry.npm.wps.cn/@vueuse/metadata/download/@vueuse/metadata-9.13.0.tgz}
+
+  '@vueuse/shared@9.13.0':
+    resolution: {integrity: sha1-CJ/0zE4uekAV5XqPMuSznQljU7k=, tarball: https://registry.npm.wps.cn/@vueuse/shared/download/@vueuse/shared-9.13.0.tgz}
+
+  accepts@1.3.8:
+    resolution: {integrity: sha1-C/C+EltnAUrcsLCSHmLbe//hay4=, tarball: https://registry.npm.wps.cn/accepts/download/accepts-1.3.8.tgz}
+    engines: {node: '>= 0.6'}
+
+  acorn@8.15.0:
+    resolution: {integrity: sha1-o2CJi8QV7arEbIJB9jg5dbkwuBY=, tarball: https://registry.npm.wps.cn/acorn/download/acorn-8.15.0.tgz}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  alien-signals@3.1.0:
+    resolution: {integrity: sha1-BuwyVn8XJNrtJNt2i3buzYiEoXU=, tarball: https://registry.npm.wps.cn/alien-signals/download/alien-signals-3.1.0.tgz}
+
+  anymatch@3.1.3:
+    resolution: {integrity: sha1-eQxYsZuhcgqEIFtXxhjVrYUklz4=, tarball: https://registry.npm.wps.cn/anymatch/download/anymatch-3.1.3.tgz}
+    engines: {node: '>= 8'}
+
+  argparse@2.0.1:
+    resolution: {integrity: sha1-JG9Q88p4oyQPbJl+ipvR6sSeSzg=, tarball: https://registry.npm.wps.cn/argparse/download/argparse-2.0.1.tgz}
+
+  async-validator@4.2.5:
+    resolution: {integrity: sha1-yW6jMypSFpnQr6rO7VEKVGVsYzk=, tarball: https://registry.npm.wps.cn/async-validator/download/async-validator-4.2.5.tgz}
+
+  asynckit@0.4.0:
+    resolution: {integrity: sha1-x57Zf380y48robyXkLzDZkdLS3k=, tarball: https://registry.npm.wps.cn/asynckit/download/asynckit-0.4.0.tgz}
+
+  axios@1.13.2:
+    resolution: {integrity: sha1-mtoSC3taskUJVT7D5AEjUhEX9oc=, tarball: https://registry.npm.wps.cn/axios/download/axios-1.13.2.tgz}
+
+  binary-extensions@2.3.0:
+    resolution: {integrity: sha1-9uFKl4WNMnJSIAJC1Mz+UixEVSI=, tarball: https://registry.npm.wps.cn/binary-extensions/download/binary-extensions-2.3.0.tgz}
+    engines: {node: '>=8'}
+
+  braces@3.0.3:
+    resolution: {integrity: sha1-SQMy9AkZRSJy1VqEgK3AxEE1h4k=, tarball: https://registry.npm.wps.cn/braces/download/braces-3.0.3.tgz}
+    engines: {node: '>=8'}
+
+  bytes@3.1.2:
+    resolution: {integrity: sha1-iwvuuYYFrfGxKPpDhkA8AJ4CIaU=, tarball: https://registry.npm.wps.cn/bytes/download/bytes-3.1.2.tgz}
+    engines: {node: '>= 0.8'}
+
+  cac@6.7.14:
+    resolution: {integrity: sha1-gE4eb1Bu42PLDjzLsJytXdmHCVk=, tarball: https://registry.npm.wps.cn/cac/download/cac-6.7.14.tgz}
+    engines: {node: '>=8'}
+
+  call-bind-apply-helpers@1.0.2:
+    resolution: {integrity: sha1-S1QowiK+mF15w9gmV0edvgtZstY=, tarball: https://registry.npm.wps.cn/call-bind-apply-helpers/download/call-bind-apply-helpers-1.0.2.tgz}
+    engines: {node: '>= 0.4'}
+
+  call-bound@1.0.4:
+    resolution: {integrity: sha1-I43pNdKippKSjFOMfM+pEGf9Bio=, tarball: https://registry.npm.wps.cn/call-bound/download/call-bound-1.0.4.tgz}
+    engines: {node: '>= 0.4'}
+
+  chokidar@3.6.0:
+    resolution: {integrity: sha1-GXxsxmnvKo3F57TZfuTgksPrDVs=, tarball: https://registry.npm.wps.cn/chokidar/download/chokidar-3.6.0.tgz}
+    engines: {node: '>= 8.10.0'}
+
+  chokidar@4.0.3:
+    resolution: {integrity: sha1-e+N6TAPJruHs/oYqSiOyxwwgXTA=, tarball: https://registry.npm.wps.cn/chokidar/download/chokidar-4.0.3.tgz}
+    engines: {node: '>= 14.16.0'}
+
+  co-body@6.2.0:
+    resolution: {integrity: sha1-r9d21g5WWfTu6GLfg0mWmOsa6hs=, tarball: https://registry.npm.wps.cn/co-body/download/co-body-6.2.0.tgz}
+    engines: {node: '>=8.0.0'}
+
+  colorette@2.0.20:
+    resolution: {integrity: sha1-nreT5oMwZ/cjWQL807CZF6AAqVo=, tarball: https://registry.npm.wps.cn/colorette/download/colorette-2.0.20.tgz}
+
+  combined-stream@1.0.8:
+    resolution: {integrity: sha1-w9RaizT9cwYxoRCoolIGgrMdWn8=, tarball: https://registry.npm.wps.cn/combined-stream/download/combined-stream-1.0.8.tgz}
+    engines: {node: '>= 0.8'}
+
+  confbox@0.1.8:
+    resolution: {integrity: sha1-gg1z07PILZvZEGUsXU1Znvj/iwY=, tarball: https://registry.npm.wps.cn/confbox/download/confbox-0.1.8.tgz}
+
+  confbox@0.2.2:
+    resolution: {integrity: sha1-hlL1OWHHTZ4IF4S+7XhVWXSpwRA=, tarball: https://registry.npm.wps.cn/confbox/download/confbox-0.2.2.tgz}
+
+  consola@3.4.2:
+    resolution: {integrity: sha1-WvEQFFOXu2ev2rdwE/3DTK5ZDqc=, tarball: https://registry.npm.wps.cn/consola/download/consola-3.4.2.tgz}
+    engines: {node: ^14.18.0 || >=16.10.0}
+
+  content-disposition@0.5.4:
+    resolution: {integrity: sha1-i4K076yCUSoCuwsdzsnSxejrW/4=, tarball: https://registry.npm.wps.cn/content-disposition/download/content-disposition-0.5.4.tgz}
+    engines: {node: '>= 0.6'}
+
+  content-type@1.0.5:
+    resolution: {integrity: sha1-i3cxYmVtHRCGeEyPI6VM5tc9eRg=, tarball: https://registry.npm.wps.cn/content-type/download/content-type-1.0.5.tgz}
+    engines: {node: '>= 0.6'}
+
+  cookies@0.9.1:
+    resolution: {integrity: sha1-P/7W9gu0+18Ub+7tulCsxBivZ+M=, tarball: https://registry.npm.wps.cn/cookies/download/cookies-0.9.1.tgz}
+    engines: {node: '>= 0.8'}
+
+  copy-to@2.0.1:
+    resolution: {integrity: sha1-JoD7uAaKSNCGVrYJgJK9r8kG9KU=, tarball: https://registry.npm.wps.cn/copy-to/download/copy-to-2.0.1.tgz}
+
+  cron-parser@4.9.0:
+    resolution: {integrity: sha1-A0BpSvPkagiUl4xvUqbbtcDxGtU=, tarball: https://registry.npm.wps.cn/cron-parser/download/cron-parser-4.9.0.tgz}
+    engines: {node: '>=12.0.0'}
+
+  css-tree@3.1.0:
+    resolution: {integrity: sha1-eqvANfTma1yG9UVw1V4FsTRusP0=, tarball: https://registry.npm.wps.cn/css-tree/download/css-tree-3.1.0.tgz}
+    engines: {node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0}
+
+  csstype@3.2.3:
+    resolution: {integrity: sha1-7EjA8+mT5QZIyG2lWeJhCZXPmJo=, tarball: https://registry.npm.wps.cn/csstype/download/csstype-3.2.3.tgz}
+
+  dayjs@1.11.19:
+    resolution: {integrity: sha1-FdyY6FS7Q5F/EgIYBq+JfFiuKTg=, tarball: https://registry.npm.wps.cn/dayjs/download/dayjs-1.11.19.tgz}
+
+  debug@3.2.7:
+    resolution: {integrity: sha1-clgLfpFF+zm2Z2+cXl+xALk0F5o=, tarball: https://registry.npm.wps.cn/debug/download/debug-3.2.7.tgz}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+
+  debug@4.4.3:
+    resolution: {integrity: sha1-xq5DLZvZZiWC/OCHCbA4xY6ePWo=, tarball: https://registry.npm.wps.cn/debug/download/debug-4.4.3.tgz}
+    engines: {node: '>=6.0'}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+
+  deep-equal@1.0.1:
+    resolution: {integrity: sha1-9dJgKStmDghO/0zbyfCK0yR0SLU=, tarball: https://registry.npm.wps.cn/deep-equal/download/deep-equal-1.0.1.tgz}
+
+  defu@6.1.4:
+    resolution: {integrity: sha1-Tgyc+f9o/l89fydlzBoBLf3LBHk=, tarball: https://registry.npm.wps.cn/defu/download/defu-6.1.4.tgz}
+
+  delayed-stream@1.0.0:
+    resolution: {integrity: sha1-3zrhmayt+31ECqrgsp4icrJOxhk=, tarball: https://registry.npm.wps.cn/delayed-stream/download/delayed-stream-1.0.0.tgz}
+    engines: {node: '>=0.4.0'}
+
+  delegates@1.0.0:
+    resolution: {integrity: sha1-hMbhWbgZBP3KWaDvRM2HDTElD5o=, tarball: https://registry.npm.wps.cn/delegates/download/delegates-1.0.0.tgz}
+
+  depd@1.1.2:
+    resolution: {integrity: sha1-m81S4UwJd2PnSbJ0xDRu0uVgtak=, tarball: https://registry.npm.wps.cn/depd/download/depd-1.1.2.tgz}
+    engines: {node: '>= 0.6'}
+
+  depd@2.0.0:
+    resolution: {integrity: sha1-tpYWPMdXVg0JzyLMj60Vcbeedt8=, tarball: https://registry.npm.wps.cn/depd/download/depd-2.0.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  destr@2.0.5:
+    resolution: {integrity: sha1-fREv8bkl+40gefrFvbSpCXO1H9s=, tarball: https://registry.npm.wps.cn/destr/download/destr-2.0.5.tgz}
+
+  destroy@1.2.0:
+    resolution: {integrity: sha1-SANzVQmti+VSk0xn32FPlOZvoBU=, tarball: https://registry.npm.wps.cn/destroy/download/destroy-1.2.0.tgz}
+    engines: {node: '>= 0.8', npm: 1.2.8000 || >= 1.4.16}
+
+  detect-libc@1.0.3:
+    resolution: {integrity: sha1-+hN8S9aY7fVc1c0CrFWfkaTEups=, tarball: https://registry.npm.wps.cn/detect-libc/download/detect-libc-1.0.3.tgz}
+    engines: {node: '>=0.10'}
+    hasBin: true
+
+  dotenv@17.2.3:
+    resolution: {integrity: sha1-rZldaZf2ObEQZfQZoi+r9WfNuaI=, tarball: https://registry.npm.wps.cn/dotenv/download/dotenv-17.2.3.tgz}
+    engines: {node: '>=12'}
+
+  dunder-proto@1.0.1:
+    resolution: {integrity: sha1-165mfh3INIL4tw/Q9u78UNow9Yo=, tarball: https://registry.npm.wps.cn/dunder-proto/download/dunder-proto-1.0.1.tgz}
+    engines: {node: '>= 0.4'}
+
+  duplexer@0.1.2:
+    resolution: {integrity: sha1-Or5DrvODX4rgd9E23c4PJ2sEAOY=, tarball: https://registry.npm.wps.cn/duplexer/download/duplexer-0.1.2.tgz}
+
+  ee-first@1.1.1:
+    resolution: {integrity: sha1-WQxhFWsK4vTwJVcyoViyZrxWsh0=, tarball: https://registry.npm.wps.cn/ee-first/download/ee-first-1.1.1.tgz}
+
+  element-plus@2.11.9:
+    resolution: {integrity: sha1-KQHy8mMA8bRhoaLATdYtHgHLkDc=, tarball: https://registry.npm.wps.cn/element-plus/download/element-plus-2.11.9.tgz}
+    peerDependencies:
+      vue: ^3.2.0
+
+  encodeurl@2.0.0:
+    resolution: {integrity: sha1-e46omAd9fkCdOsRUdOo46vCFelg=, tarball: https://registry.npm.wps.cn/encodeurl/download/encodeurl-2.0.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  entities@4.5.0:
+    resolution: {integrity: sha1-XSaOpecRPsdMTQM7eepaNaSI+0g=, tarball: https://registry.npm.wps.cn/entities/download/entities-4.5.0.tgz}
+    engines: {node: '>=0.12'}
+
+  es-define-property@1.0.1:
+    resolution: {integrity: sha1-mD6y+aZyTpMD9hrd8BHHLgngsPo=, tarball: https://registry.npm.wps.cn/es-define-property/download/es-define-property-1.0.1.tgz}
+    engines: {node: '>= 0.4'}
+
+  es-errors@1.3.0:
+    resolution: {integrity: sha1-BfdaJdq5jk+x3NXhRywFRtUFfI8=, tarball: https://registry.npm.wps.cn/es-errors/download/es-errors-1.3.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  es-object-atoms@1.1.1:
+    resolution: {integrity: sha1-HE8sSDcydZfOadLKGQp/3RcjOME=, tarball: https://registry.npm.wps.cn/es-object-atoms/download/es-object-atoms-1.1.1.tgz}
+    engines: {node: '>= 0.4'}
+
+  es-set-tostringtag@2.1.0:
+    resolution: {integrity: sha1-8x274MGDsAptJutjJcgQwP0YvU0=, tarball: https://registry.npm.wps.cn/es-set-tostringtag/download/es-set-tostringtag-2.1.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  esbuild@0.27.1:
+    resolution: {integrity: sha1-Vr9D5qS00gBGQux8CRt43gKwgxo=, tarball: https://registry.npm.wps.cn/esbuild/download/esbuild-0.27.1.tgz}
+    engines: {node: '>=18'}
+    hasBin: true
+
+  escape-html@1.0.3:
+    resolution: {integrity: sha1-Aljq5NPQwJdN4cFpGI7wBR0dGYg=, tarball: https://registry.npm.wps.cn/escape-html/download/escape-html-1.0.3.tgz}
+
+  escape-string-regexp@5.0.0:
+    resolution: {integrity: sha1-RoMSa1ALYXYvLb66zhgG6L4xscg=, tarball: https://registry.npm.wps.cn/escape-string-regexp/download/escape-string-regexp-5.0.0.tgz}
+    engines: {node: '>=12'}
+
+  estree-walker@2.0.2:
+    resolution: {integrity: sha1-UvAQF4wqTBF6d1fP6UKtt9LaTKw=, tarball: https://registry.npm.wps.cn/estree-walker/download/estree-walker-2.0.2.tgz}
+
+  estree-walker@3.0.3:
+    resolution: {integrity: sha1-Z8PlSexAKkh7T8GT0ZU6UkdSNA0=, tarball: https://registry.npm.wps.cn/estree-walker/download/estree-walker-3.0.3.tgz}
+
+  exsolve@1.0.8:
+    resolution: {integrity: sha1-f1402mHNERbe2lE25iKSwJb1BhM=, tarball: https://registry.npm.wps.cn/exsolve/download/exsolve-1.0.8.tgz}
+
+  fdir@6.5.0:
+    resolution: {integrity: sha1-7Sq5Z6MxreYvGNB32uGSaE1Q01A=, tarball: https://registry.npm.wps.cn/fdir/download/fdir-6.5.0.tgz}
+    engines: {node: '>=12.0.0'}
+    peerDependencies:
+      picomatch: ^3 || ^4
+    peerDependenciesMeta:
+      picomatch:
+        optional: true
+
+  fill-range@7.1.1:
+    resolution: {integrity: sha1-RCZdPKwH4+p9wkdRY4BkN1SgUpI=, tarball: https://registry.npm.wps.cn/fill-range/download/fill-range-7.1.1.tgz}
+    engines: {node: '>=8'}
+
+  follow-redirects@1.15.11:
+    resolution: {integrity: sha1-d31z1yqS+OxNLkEOtHNSpWuOg0A=, tarball: https://registry.npm.wps.cn/follow-redirects/download/follow-redirects-1.15.11.tgz}
+    engines: {node: '>=4.0'}
+    peerDependencies:
+      debug: '*'
+    peerDependenciesMeta:
+      debug:
+        optional: true
+
+  form-data@4.0.5:
+    resolution: {integrity: sha1-tJ5IhYBF/0y/awPhgFzrytNnkFM=, tarball: https://registry.npm.wps.cn/form-data/download/form-data-4.0.5.tgz}
+    engines: {node: '>= 6'}
+
+  fresh@0.5.2:
+    resolution: {integrity: sha1-PYyt2Q2XZWn6g1qx+OSyOhBWBac=, tarball: https://registry.npm.wps.cn/fresh/download/fresh-0.5.2.tgz}
+    engines: {node: '>= 0.6'}
+
+  fsevents@2.3.3:
+    resolution: {integrity: sha1-ysZAd4XQNnWipeGlMFxpezR9kNY=, tarball: https://registry.npm.wps.cn/fsevents/download/fsevents-2.3.3.tgz}
+    engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
+    os: [darwin]
+
+  function-bind@1.1.2:
+    resolution: {integrity: sha1-LALYZNl/PqbIgwxGTL0Rq26rehw=, tarball: https://registry.npm.wps.cn/function-bind/download/function-bind-1.1.2.tgz}
+
+  get-intrinsic@1.3.0:
+    resolution: {integrity: sha1-dD8OO2lkqTpUke0b/6rgVNf5jQE=, tarball: https://registry.npm.wps.cn/get-intrinsic/download/get-intrinsic-1.3.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  get-proto@1.0.1:
+    resolution: {integrity: sha1-FQs/J0OGnvPoUewMSdFbHRTQDuE=, tarball: https://registry.npm.wps.cn/get-proto/download/get-proto-1.0.1.tgz}
+    engines: {node: '>= 0.4'}
+
+  get-tsconfig@4.13.0:
+    resolution: {integrity: sha1-/N2ZHm0iq5pgDwDpHDGHB6XZoNc=, tarball: https://registry.npm.wps.cn/get-tsconfig/download/get-tsconfig-4.13.0.tgz}
+
+  glob-parent@5.1.2:
+    resolution: {integrity: sha1-hpgyxYA0/mikCTwX3BXoNA2EAcQ=, tarball: https://registry.npm.wps.cn/glob-parent/download/glob-parent-5.1.2.tgz}
+    engines: {node: '>= 6'}
+
+  globals@11.12.0:
+    resolution: {integrity: sha1-q4eVM4hooLq9hSV1gBjCp+uVxC4=, tarball: https://registry.npm.wps.cn/globals/download/globals-11.12.0.tgz}
+    engines: {node: '>=4'}
+
+  gopd@1.2.0:
+    resolution: {integrity: sha1-ifVrghe9vIgCvSmd9tfxCB1+UaE=, tarball: https://registry.npm.wps.cn/gopd/download/gopd-1.2.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  gzip-size@6.0.0:
+    resolution: {integrity: sha1-BlNn/VDCOcBnHLy61b4+LusQ5GI=, tarball: https://registry.npm.wps.cn/gzip-size/download/gzip-size-6.0.0.tgz}
+    engines: {node: '>=10'}
+
+  has-symbols@1.1.0:
+    resolution: {integrity: sha1-/JxqeDoISVHQuXH+EBjegTcHozg=, tarball: https://registry.npm.wps.cn/has-symbols/download/has-symbols-1.1.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  has-tostringtag@1.0.2:
+    resolution: {integrity: sha1-LNxC1AvvLltO6rfAGnPFTOerWrw=, tarball: https://registry.npm.wps.cn/has-tostringtag/download/has-tostringtag-1.0.2.tgz}
+    engines: {node: '>= 0.4'}
+
+  hasown@2.0.2:
+    resolution: {integrity: sha1-AD6vkb563DcuhOxZ3DclLO24AAM=, tarball: https://registry.npm.wps.cn/hasown/download/hasown-2.0.2.tgz}
+    engines: {node: '>= 0.4'}
+
+  http-assert@1.5.0:
+    resolution: {integrity: sha1-w4nM2HrBbtLfpiRv1zuSaqAOa48=, tarball: https://registry.npm.wps.cn/http-assert/download/http-assert-1.5.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  http-errors@1.6.3:
+    resolution: {integrity: sha1-i1VoC7S+KDoLW/TqLjhYC+HZMg0=, tarball: https://registry.npm.wps.cn/http-errors/download/http-errors-1.6.3.tgz}
+    engines: {node: '>= 0.6'}
+
+  http-errors@1.8.1:
+    resolution: {integrity: sha1-fD8oV3y8iiBziEVdvWIpXtB71ow=, tarball: https://registry.npm.wps.cn/http-errors/download/http-errors-1.8.1.tgz}
+    engines: {node: '>= 0.6'}
+
+  http-errors@2.0.1:
+    resolution: {integrity: sha1-NtL2W8kJyHkAGN02+02T2myq4Gs=, tarball: https://registry.npm.wps.cn/http-errors/download/http-errors-2.0.1.tgz}
+    engines: {node: '>= 0.8'}
+
+  iconv-lite@0.4.24:
+    resolution: {integrity: sha1-ICK0sl+93CHS9SSXSkdKr+czkIs=, tarball: https://registry.npm.wps.cn/iconv-lite/download/iconv-lite-0.4.24.tgz}
+    engines: {node: '>=0.10.0'}
+
+  immutable@5.1.4:
+    resolution: {integrity: sha1-4/jB/ntWfVbPJmmPMZGMJB2ujB8=, tarball: https://registry.npm.wps.cn/immutable/download/immutable-5.1.4.tgz}
+
+  inflation@2.1.0:
+    resolution: {integrity: sha1-khTbEaR+b3VtERxPnflpccYPiGw=, tarball: https://registry.npm.wps.cn/inflation/download/inflation-2.1.0.tgz}
+    engines: {node: '>= 0.8.0'}
+
+  inherits@2.0.3:
+    resolution: {integrity: sha1-Yzwsg+PaQqUC9SRmAiSA9CCCYd4=, tarball: https://registry.npm.wps.cn/inherits/download/inherits-2.0.3.tgz}
+
+  inherits@2.0.4:
+    resolution: {integrity: sha1-D6LGT5MpF8NDOg3tVTY6rjdBa3w=, tarball: https://registry.npm.wps.cn/inherits/download/inherits-2.0.4.tgz}
+
+  is-binary-path@2.1.0:
+    resolution: {integrity: sha1-6h9/O4DwZCNug0cPhsCcJU+0Wwk=, tarball: https://registry.npm.wps.cn/is-binary-path/download/is-binary-path-2.1.0.tgz}
+    engines: {node: '>=8'}
+
+  is-extglob@2.1.1:
+    resolution: {integrity: sha1-qIwCU1eR8C7TfHahueqXc8gz+MI=, tarball: https://registry.npm.wps.cn/is-extglob/download/is-extglob-2.1.1.tgz}
+    engines: {node: '>=0.10.0'}
+
+  is-glob@4.0.3:
+    resolution: {integrity: sha1-ZPYeQsu7LuwgcanawLKLoeZdUIQ=, tarball: https://registry.npm.wps.cn/is-glob/download/is-glob-4.0.3.tgz}
+    engines: {node: '>=0.10.0'}
+
+  is-number@7.0.0:
+    resolution: {integrity: sha1-dTU0W4lnNNX4DE0GxQlVUnoU8Ss=, tarball: https://registry.npm.wps.cn/is-number/download/is-number-7.0.0.tgz}
+    engines: {node: '>=0.12.0'}
+
+  jiti@2.6.1:
+    resolution: {integrity: sha1-F47y/JoaWUJIwgYnzYIBh6TXjZI=, tarball: https://registry.npm.wps.cn/jiti/download/jiti-2.6.1.tgz}
+    hasBin: true
+
+  js-tokens@4.0.0:
+    resolution: {integrity: sha1-GSA/tZmR35jjoocFDUZHzerzJJk=, tarball: https://registry.npm.wps.cn/js-tokens/download/js-tokens-4.0.0.tgz}
+
+  js-tokens@9.0.1:
+    resolution: {integrity: sha1-LsQ5ZGWENSlvZ2GzThBnHC2VJ/Q=, tarball: https://registry.npm.wps.cn/js-tokens/download/js-tokens-9.0.1.tgz}
+
+  jsesc@3.1.0:
+    resolution: {integrity: sha1-dNM1ojT2ftGZB/2t+sfM+dQJgl0=, tarball: https://registry.npm.wps.cn/jsesc/download/jsesc-3.1.0.tgz}
+    engines: {node: '>=6'}
+    hasBin: true
+
+  keygrip@1.1.0:
+    resolution: {integrity: sha1-hxsWgdXhWcYqRFsMdLYV4JF+ciY=, tarball: https://registry.npm.wps.cn/keygrip/download/keygrip-1.1.0.tgz}
+    engines: {node: '>= 0.6'}
+
+  koa-bodyparser@4.4.1:
+    resolution: {integrity: sha1-qQjYSOFCzFfZ7s5HjpMr8A3OMCk=, tarball: https://registry.npm.wps.cn/koa-bodyparser/download/koa-bodyparser-4.4.1.tgz}
+    engines: {node: '>=8.0.0'}
+
+  koa-compose@4.1.0:
+    resolution: {integrity: sha1-UHMGuTcZAdtBEhyBLpI9DWfT6Hc=, tarball: https://registry.npm.wps.cn/koa-compose/download/koa-compose-4.1.0.tgz}
+
+  koa-send@5.0.1:
+    resolution: {integrity: sha1-Odzuv6+zldDWC+r/ujpwtPVD/nk=, tarball: https://registry.npm.wps.cn/koa-send/download/koa-send-5.0.1.tgz}
+    engines: {node: '>= 8'}
+
+  koa-static@5.0.0:
+    resolution: {integrity: sha1-XpL8lrU3rVIZ9CUxnJW2R3J3aUM=, tarball: https://registry.npm.wps.cn/koa-static/download/koa-static-5.0.0.tgz}
+    engines: {node: '>= 7.6.0'}
+
+  koa@3.1.1:
+    resolution: {integrity: sha1-VVC+909pBBKx9vKjy+2FG4DtmAk=, tarball: https://registry.npm.wps.cn/koa/download/koa-3.1.1.tgz}
+    engines: {node: '>= 18'}
+
+  linkify-it@5.0.0:
+    resolution: {integrity: sha1-nvI4v6bccL2Of5VytS02mvVptCE=, tarball: https://registry.npm.wps.cn/linkify-it/download/linkify-it-5.0.0.tgz}
+
+  local-pkg@1.1.2:
+    resolution: {integrity: sha1-wD0gh4cSZEUwP4FhYZ3HAa+kq7U=, tarball: https://registry.npm.wps.cn/local-pkg/download/local-pkg-1.1.2.tgz}
+    engines: {node: '>=14'}
+
+  lodash-es@4.17.21:
+    resolution: {integrity: sha1-Q+YmxG5lkbd1C+srUBFzkMYJ4+4=, tarball: https://registry.npm.wps.cn/lodash-es/download/lodash-es-4.17.21.tgz}
+
+  lodash-unified@1.0.3:
+    resolution: {integrity: sha1-gLHqwQ7S6wLtGJ8IYUopwn0HyJQ=, tarball: https://registry.npm.wps.cn/lodash-unified/download/lodash-unified-1.0.3.tgz}
+    peerDependencies:
+      '@types/lodash-es': '*'
+      lodash: '*'
+      lodash-es: '*'
+
+  lodash@4.17.21:
+    resolution: {integrity: sha1-Z5WRxWTDv/quhFTPCz3zcMPWkRw=, tarball: https://registry.npm.wps.cn/lodash/download/lodash-4.17.21.tgz}
+
+  long-timeout@0.1.1:
+    resolution: {integrity: sha1-lyHXiLR+C8taJMLivuGg2lXatRQ=, tarball: https://registry.npm.wps.cn/long-timeout/download/long-timeout-0.1.1.tgz}
+
+  lowdb@7.0.1:
+    resolution: {integrity: sha1-c1SmhFR9diBrHHMLlDRgQjWxJeU=, tarball: https://registry.npm.wps.cn/lowdb/download/lowdb-7.0.1.tgz}
+    engines: {node: '>=18'}
+
+  luxon@3.7.2:
+    resolution: {integrity: sha1-1pfkj0eFU8yhh6D4Q2r/Ro47oLo=, tarball: https://registry.npm.wps.cn/luxon/download/luxon-3.7.2.tgz}
+    engines: {node: '>=12'}
+
+  magic-string@0.30.21:
+    resolution: {integrity: sha1-VnY+wJoPqAkd8nh5/ZTRkHjADZE=, tarball: https://registry.npm.wps.cn/magic-string/download/magic-string-0.30.21.tgz}
+
+  markdown-it@14.1.0:
+    resolution: {integrity: sha1-PDxZkog8Yz20cUzLTXtZNdmLfUU=, tarball: https://registry.npm.wps.cn/markdown-it/download/markdown-it-14.1.0.tgz}
+    hasBin: true
+
+  math-intrinsics@1.1.0:
+    resolution: {integrity: sha1-oN10voHiqlwvJ+Zc4oNgXuTit/k=, tarball: https://registry.npm.wps.cn/math-intrinsics/download/math-intrinsics-1.1.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  mdn-data@2.12.2:
+    resolution: {integrity: sha1-mubEGp5lrfYTGLMr/3tk+/sT+M8=, tarball: https://registry.npm.wps.cn/mdn-data/download/mdn-data-2.12.2.tgz}
+
+  mdurl@2.0.0:
+    resolution: {integrity: sha1-gGduwEMwJd0+F+6YPQ/o3loiN+A=, tarball: https://registry.npm.wps.cn/mdurl/download/mdurl-2.0.0.tgz}
+
+  media-typer@0.3.0:
+    resolution: {integrity: sha1-hxDXrwqmJvj/+hzgAWhUUmMlV0g=, tarball: https://registry.npm.wps.cn/media-typer/download/media-typer-0.3.0.tgz}
+    engines: {node: '>= 0.6'}
+
+  media-typer@1.1.0:
+    resolution: {integrity: sha1-ardLjy0zIPIGSyqHo455Mf86VWE=, tarball: https://registry.npm.wps.cn/media-typer/download/media-typer-1.1.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  memoize-one@6.0.0:
+    resolution: {integrity: sha1-slkbhx7YKUiu5HJ9xqvO7qyMEEU=, tarball: https://registry.npm.wps.cn/memoize-one/download/memoize-one-6.0.0.tgz}
+
+  micromatch@4.0.8:
+    resolution: {integrity: sha1-1m+hjzpHB2eJMgubGvMr2G2fogI=, tarball: https://registry.npm.wps.cn/micromatch/download/micromatch-4.0.8.tgz}
+    engines: {node: '>=8.6'}
+
+  mime-db@1.52.0:
+    resolution: {integrity: sha1-u6vNwChZ9JhzAchW4zh85exDv3A=, tarball: https://registry.npm.wps.cn/mime-db/download/mime-db-1.52.0.tgz}
+    engines: {node: '>= 0.6'}
+
+  mime-db@1.54.0:
+    resolution: {integrity: sha1-zds+5PnGRTDf9kAjZmHULLajFPU=, tarball: https://registry.npm.wps.cn/mime-db/download/mime-db-1.54.0.tgz}
+    engines: {node: '>= 0.6'}
+
+  mime-types@2.1.35:
+    resolution: {integrity: sha1-OBqHG2KnNEUGYK497uRIE/cNlZo=, tarball: https://registry.npm.wps.cn/mime-types/download/mime-types-2.1.35.tgz}
+    engines: {node: '>= 0.6'}
+
+  mime-types@3.0.2:
+    resolution: {integrity: sha1-OQAtQYJXXVrwNv+hGBAPJSSy4qs=, tarball: https://registry.npm.wps.cn/mime-types/download/mime-types-3.0.2.tgz}
+    engines: {node: '>=18'}
+
+  mlly@1.8.0:
+    resolution: {integrity: sha1-4HRhK5OK+Ouh6vQymcvInLctgk4=, tarball: https://registry.npm.wps.cn/mlly/download/mlly-1.8.0.tgz}
+
+  mrmime@2.0.1:
+    resolution: {integrity: sha1-vD6H95h4U6VMmFDusfEHjNRK3dw=, tarball: https://registry.npm.wps.cn/mrmime/download/mrmime-2.0.1.tgz}
+    engines: {node: '>=10'}
+
+  ms@2.1.3:
+    resolution: {integrity: sha1-V0yBOM4dK1hh8LRFedut1gxmFbI=, tarball: https://registry.npm.wps.cn/ms/download/ms-2.1.3.tgz}
+
+  muggle-string@0.4.1:
+    resolution: {integrity: sha1-OzZr1Dsy+AncIGWVNN0w58ig0yg=, tarball: https://registry.npm.wps.cn/muggle-string/download/muggle-string-0.4.1.tgz}
+
+  nanoid@3.3.11:
+    resolution: {integrity: sha1-T08RLO++MDIC8hmYOBKJNiZtGFs=, tarball: https://registry.npm.wps.cn/nanoid/download/nanoid-3.3.11.tgz}
+    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
+    hasBin: true
+
+  negotiator@0.6.3:
+    resolution: {integrity: sha1-WOMjpy/twNb5zU0x/kn1FHlZDM0=, tarball: https://registry.npm.wps.cn/negotiator/download/negotiator-0.6.3.tgz}
+    engines: {node: '>= 0.6'}
+
+  node-addon-api@7.1.1:
+    resolution: {integrity: sha1-Grpmk7DyVSWKBJ1iEykykyKq1Vg=, tarball: https://registry.npm.wps.cn/node-addon-api/download/node-addon-api-7.1.1.tgz}
+
+  node-fetch-native@1.6.7:
+    resolution: {integrity: sha1-nQnKYwZsxIQjIR7UyvXXAHXXanE=, tarball: https://registry.npm.wps.cn/node-fetch-native/download/node-fetch-native-1.6.7.tgz}
+
+  node-schedule@2.1.1:
+    resolution: {integrity: sha1-aViyxa+INJVPabsKepfGK5cYXeM=, tarball: https://registry.npm.wps.cn/node-schedule/download/node-schedule-2.1.1.tgz}
+    engines: {node: '>=6'}
+
+  normalize-path@3.0.0:
+    resolution: {integrity: sha1-Dc1p/yOhybEf0JeDFmRKA4ghamU=, tarball: https://registry.npm.wps.cn/normalize-path/download/normalize-path-3.0.0.tgz}
+    engines: {node: '>=0.10.0'}
+
+  normalize-wheel-es@1.2.0:
+    resolution: {integrity: sha1-D6JZPWGfckWlQWUmGRBasHas8J4=, tarball: https://registry.npm.wps.cn/normalize-wheel-es/download/normalize-wheel-es-1.2.0.tgz}
+
+  object-inspect@1.13.4:
+    resolution: {integrity: sha1-g3UmXiG8IND6WCwi4bE0hdbgAhM=, tarball: https://registry.npm.wps.cn/object-inspect/download/object-inspect-1.13.4.tgz}
+    engines: {node: '>= 0.4'}
+
+  ofetch@1.5.1:
+    resolution: {integrity: sha1-XEPMVuAzmLJzAUlXBgNEJUUFxcc=, tarball: https://registry.npm.wps.cn/ofetch/download/ofetch-1.5.1.tgz}
+
+  on-finished@2.4.1:
+    resolution: {integrity: sha1-WMjEQRblSEWtV/FKsQsDUzGErD8=, tarball: https://registry.npm.wps.cn/on-finished/download/on-finished-2.4.1.tgz}
+    engines: {node: '>= 0.8'}
+
+  package-manager-detector@1.6.0:
+    resolution: {integrity: sha1-cNDPCqAsh37q9mxNmE7eC+kTBzQ=, tarball: https://registry.npm.wps.cn/package-manager-detector/download/package-manager-detector-1.6.0.tgz}
+
+  parseurl@1.3.3:
+    resolution: {integrity: sha1-naGee+6NEt/wUT7Vt2lXeTvC6NQ=, tarball: https://registry.npm.wps.cn/parseurl/download/parseurl-1.3.3.tgz}
+    engines: {node: '>= 0.8'}
+
+  path-browserify@1.0.1:
+    resolution: {integrity: sha1-2YRUqcN1PVeQhg8W9ohnueRr4f0=, tarball: https://registry.npm.wps.cn/path-browserify/download/path-browserify-1.0.1.tgz}
+
+  path-is-absolute@1.0.1:
+    resolution: {integrity: sha1-F0uSaHNVNP+8es5r9TpanhtcX18=, tarball: https://registry.npm.wps.cn/path-is-absolute/download/path-is-absolute-1.0.1.tgz}
+    engines: {node: '>=0.10.0'}
+
+  path-to-regexp@8.3.0:
+    resolution: {integrity: sha1-qoGKaYH5kyEAOgiYfTzsnDR0zR8=, tarball: https://registry.npm.wps.cn/path-to-regexp/download/path-to-regexp-8.3.0.tgz}
+
+  pathe@2.0.3:
+    resolution: {integrity: sha1-PsvsVUIWhbcKnahyss/z4cvtFxY=, tarball: https://registry.npm.wps.cn/pathe/download/pathe-2.0.3.tgz}
+
+  perfect-debounce@1.0.0:
+    resolution: {integrity: sha1-nC6LwwsWnMmEpYt9WygEmDlZHSo=, tarball: https://registry.npm.wps.cn/perfect-debounce/download/perfect-debounce-1.0.0.tgz}
+
+  picocolors@1.1.1:
+    resolution: {integrity: sha1-PTIa8+q5ObCDyPkpodEs2oHCa2s=, tarball: https://registry.npm.wps.cn/picocolors/download/picocolors-1.1.1.tgz}
+
+  picomatch@2.3.1:
+    resolution: {integrity: sha1-O6ODNzNkbZ0+SZWUbBNlpn+wekI=, tarball: https://registry.npm.wps.cn/picomatch/download/picomatch-2.3.1.tgz}
+    engines: {node: '>=8.6'}
+
+  picomatch@4.0.3:
+    resolution: {integrity: sha1-eWx2E20e6tcV2x57rXhd7daVoEI=, tarball: https://registry.npm.wps.cn/picomatch/download/picomatch-4.0.3.tgz}
+    engines: {node: '>=12'}
+
+  pkg-types@1.3.1:
+    resolution: {integrity: sha1-vXzHCIEZJ3fu9TJsGd60bokJF98=, tarball: https://registry.npm.wps.cn/pkg-types/download/pkg-types-1.3.1.tgz}
+
+  pkg-types@2.3.0:
+    resolution: {integrity: sha1-A38sGb1UApZv9oEOMnBlWMtbVyY=, tarball: https://registry.npm.wps.cn/pkg-types/download/pkg-types-2.3.0.tgz}
+
+  postcss@8.5.6:
+    resolution: {integrity: sha1-KCUAZhWmGbT2Kp50JswSCzSajzw=, tarball: https://registry.npm.wps.cn/postcss/download/postcss-8.5.6.tgz}
+    engines: {node: ^10 || ^12 || >=14}
+
+  proxy-from-env@1.1.0:
+    resolution: {integrity: sha1-4QLxbKNVQkhldV0sno6k8k1Yw+I=, tarball: https://registry.npm.wps.cn/proxy-from-env/download/proxy-from-env-1.1.0.tgz}
+
+  punycode.js@2.3.1:
+    resolution: {integrity: sha1-a1PlatdViCNOefSv+pCXLH3Yzbc=, tarball: https://registry.npm.wps.cn/punycode.js/download/punycode.js-2.3.1.tgz}
+    engines: {node: '>=6'}
+
+  qs@6.14.0:
+    resolution: {integrity: sha1-xj+kBoDSxclBQSoOiZyJr2DAqTA=, tarball: https://registry.npm.wps.cn/qs/download/qs-6.14.0.tgz}
+    engines: {node: '>=0.6'}
+
+  quansync@0.2.11:
+    resolution: {integrity: sha1-+cOt2i4ScuT4zz8UV7BMvbTuaSo=, tarball: https://registry.npm.wps.cn/quansync/download/quansync-0.2.11.tgz}
+
+  quansync@0.3.0:
+    resolution: {integrity: sha1-CqZv1CSkM5z+vYhopIznqoUiF4c=, tarball: https://registry.npm.wps.cn/quansync/download/quansync-0.3.0.tgz}
+
+  raw-body@2.5.3:
+    resolution: {integrity: sha1-EcZlDudwp94bSU8ZeSfeDJI4IuI=, tarball: https://registry.npm.wps.cn/raw-body/download/raw-body-2.5.3.tgz}
+    engines: {node: '>= 0.8'}
+
+  readdirp@3.6.0:
+    resolution: {integrity: sha1-dKNwvYVxFuJFspzJc0DNQxoCpsc=, tarball: https://registry.npm.wps.cn/readdirp/download/readdirp-3.6.0.tgz}
+    engines: {node: '>=8.10.0'}
+
+  readdirp@4.1.2:
+    resolution: {integrity: sha1-64WAFDX78qfuWPGeCSGwaPxplI0=, tarball: https://registry.npm.wps.cn/readdirp/download/readdirp-4.1.2.tgz}
+    engines: {node: '>= 14.18.0'}
+
+  resolve-path@1.4.0:
+    resolution: {integrity: sha1-xL2p9e+y/OZSR4c6s2u02DT+Fvc=, tarball: https://registry.npm.wps.cn/resolve-path/download/resolve-path-1.4.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  resolve-pkg-maps@1.0.0:
+    resolution: {integrity: sha1-YWs9wsVwVrVYjDHN9LPWTbEzcg8=, tarball: https://registry.npm.wps.cn/resolve-pkg-maps/download/resolve-pkg-maps-1.0.0.tgz}
+
+  rollup@4.53.3:
+    resolution: {integrity: sha1-28jNh0OzhxABn7gpfo16duP6pAY=, tarball: https://registry.npm.wps.cn/rollup/download/rollup-4.53.3.tgz}
+    engines: {node: '>=18.0.0', npm: '>=8.0.0'}
+    hasBin: true
+
+  safe-buffer@5.2.1:
+    resolution: {integrity: sha1-Hq+fqb2x/dTsdfWPnNtOa3gn7sY=, tarball: https://registry.npm.wps.cn/safe-buffer/download/safe-buffer-5.2.1.tgz}
+
+  safer-buffer@2.1.2:
+    resolution: {integrity: sha1-RPoWGwGHuVSd2Eu5GAL5vYOFzWo=, tarball: https://registry.npm.wps.cn/safer-buffer/download/safer-buffer-2.1.2.tgz}
+
+  sass@1.95.1:
+    resolution: {integrity: sha1-YxFmF+2GFJxGyI4MNenIRHAxZ/E=, tarball: https://registry.npm.wps.cn/sass/download/sass-1.95.1.tgz}
+    engines: {node: '>=14.0.0'}
+    hasBin: true
+
+  scule@1.3.0:
+    resolution: {integrity: sha1-bvvSL9C7gBvcxYXIkman0tqo+9M=, tarball: https://registry.npm.wps.cn/scule/download/scule-1.3.0.tgz}
+
+  setprototypeof@1.1.0:
+    resolution: {integrity: sha1-0L2FU2iHtv58DYGMuWLZ2RxU5lY=, tarball: https://registry.npm.wps.cn/setprototypeof/download/setprototypeof-1.1.0.tgz}
+
+  setprototypeof@1.2.0:
+    resolution: {integrity: sha1-ZsmiSnP5/CjL5msJ/tPTPcrxtCQ=, tarball: https://registry.npm.wps.cn/setprototypeof/download/setprototypeof-1.2.0.tgz}
+
+  side-channel-list@1.0.0:
+    resolution: {integrity: sha1-EMtZhCYxFdO3oOM2WR4pCoMK+K0=, tarball: https://registry.npm.wps.cn/side-channel-list/download/side-channel-list-1.0.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  side-channel-map@1.0.1:
+    resolution: {integrity: sha1-1rtrN5Asb+9RdOX1M/q0xzKib0I=, tarball: https://registry.npm.wps.cn/side-channel-map/download/side-channel-map-1.0.1.tgz}
+    engines: {node: '>= 0.4'}
+
+  side-channel-weakmap@1.0.2:
+    resolution: {integrity: sha1-Ed2hnVNo5Azp7CvcH7DsvAeQ7Oo=, tarball: https://registry.npm.wps.cn/side-channel-weakmap/download/side-channel-weakmap-1.0.2.tgz}
+    engines: {node: '>= 0.4'}
+
+  side-channel@1.1.0:
+    resolution: {integrity: sha1-w/z/nE2pMnhIczNeyXZfqU/2a8k=, tarball: https://registry.npm.wps.cn/side-channel/download/side-channel-1.1.0.tgz}
+    engines: {node: '>= 0.4'}
+
+  sirv@3.0.2:
+    resolution: {integrity: sha1-93X8zxDiKkCDJoSEjWNjRvQc2XA=, tarball: https://registry.npm.wps.cn/sirv/download/sirv-3.0.2.tgz}
+    engines: {node: '>=18'}
+
+  sorted-array-functions@1.3.0:
+    resolution: {integrity: sha1-hgVpVWMpTf+yyXltYCvYRZ96DdU=, tarball: https://registry.npm.wps.cn/sorted-array-functions/download/sorted-array-functions-1.3.0.tgz}
+
+  source-map-js@1.2.1:
+    resolution: {integrity: sha1-HOVlD93YerwJnto33P8CTCZnrkY=, tarball: https://registry.npm.wps.cn/source-map-js/download/source-map-js-1.2.1.tgz}
+    engines: {node: '>=0.10.0'}
+
+  statuses@1.5.0:
+    resolution: {integrity: sha1-Fhx9rBd2Wf2YEfQ3cfqZOBR4Yow=, tarball: https://registry.npm.wps.cn/statuses/download/statuses-1.5.0.tgz}
+    engines: {node: '>= 0.6'}
+
+  statuses@2.0.2:
+    resolution: {integrity: sha1-j3XuzvdlteHPzcCA2llAntQk44I=, tarball: https://registry.npm.wps.cn/statuses/download/statuses-2.0.2.tgz}
+    engines: {node: '>= 0.8'}
+
+  steno@4.0.2:
+    resolution: {integrity: sha1-m9mw/8ImoflDbykTLIuOcZnSLFA=, tarball: https://registry.npm.wps.cn/steno/download/steno-4.0.2.tgz}
+    engines: {node: '>=18'}
+
+  strip-literal@3.1.0:
+    resolution: {integrity: sha1-IiskPdLUnAvNDeiQatvYQXcZYDI=, tarball: https://registry.npm.wps.cn/strip-literal/download/strip-literal-3.1.0.tgz}
+
+  tinyexec@1.0.2:
+    resolution: {integrity: sha1-vdJzf+K6QL1vkYriZkLyZLmcolE=, tarball: https://registry.npm.wps.cn/tinyexec/download/tinyexec-1.0.2.tgz}
+    engines: {node: '>=18'}
+
+  tinyglobby@0.2.15:
+    resolution: {integrity: sha1-4ijdHmOM6pk9L9tPzS1GAqeZUcI=, tarball: https://registry.npm.wps.cn/tinyglobby/download/tinyglobby-0.2.15.tgz}
+    engines: {node: '>=12.0.0'}
+
+  to-regex-range@5.0.1:
+    resolution: {integrity: sha1-FkjESq58jZiKMmAY7XL1tN0DkuQ=, tarball: https://registry.npm.wps.cn/to-regex-range/download/to-regex-range-5.0.1.tgz}
+    engines: {node: '>=8.0'}
+
+  toidentifier@1.0.1:
+    resolution: {integrity: sha1-O+NDIaiKgg7RvYDfqjPkefu43TU=, tarball: https://registry.npm.wps.cn/toidentifier/download/toidentifier-1.0.1.tgz}
+    engines: {node: '>=0.6'}
+
+  totalist@3.0.1:
+    resolution: {integrity: sha1-ujo9YAyRWxqXhyNI95wSdHX2rPg=, tarball: https://registry.npm.wps.cn/totalist/download/totalist-3.0.1.tgz}
+    engines: {node: '>=6'}
+
+  tsscmp@1.0.6:
+    resolution: {integrity: sha1-hbmVg6w1iexL/vgltQAKqRHWBes=, tarball: https://registry.npm.wps.cn/tsscmp/download/tsscmp-1.0.6.tgz}
+    engines: {node: '>=0.6.x'}
+
+  tsx@4.21.0:
+    resolution: {integrity: sha1-Mqps8XSB4zb3Vhleb+BNrj5jCLE=, tarball: https://registry.npm.wps.cn/tsx/download/tsx-4.21.0.tgz}
+    engines: {node: '>=18.0.0'}
+    hasBin: true
+
+  type-is@1.6.18:
+    resolution: {integrity: sha1-TlUs0F3wlGfcvE73Od6J8s83wTE=, tarball: https://registry.npm.wps.cn/type-is/download/type-is-1.6.18.tgz}
+    engines: {node: '>= 0.6'}
+
+  type-is@2.0.1:
+    resolution: {integrity: sha1-ZPbPA/kvzkAVwrIkeT9r3UsGjJc=, tarball: https://registry.npm.wps.cn/type-is/download/type-is-2.0.1.tgz}
+    engines: {node: '>= 0.6'}
+
+  typescript@5.6.3:
+    resolution: {integrity: sha1-XzRJ4xydlP67F94DzAgd1W2B21s=, tarball: https://registry.npm.wps.cn/typescript/download/typescript-5.6.3.tgz}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  typescript@5.9.3:
+    resolution: {integrity: sha1-W09Z4VMQqxeiFvXWz1PuR27eZw8=, tarball: https://registry.npm.wps.cn/typescript/download/typescript-5.9.3.tgz}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  uc.micro@2.1.0:
+    resolution: {integrity: sha1-+NP30OxMPeo1p+PI76TLi0XJ5+4=, tarball: https://registry.npm.wps.cn/uc.micro/download/uc.micro-2.1.0.tgz}
+
+  ufo@1.6.1:
+    resolution: {integrity: sha1-rC2x1UYU0bIsHWA+Ou9EqF2PFGs=, tarball: https://registry.npm.wps.cn/ufo/download/ufo-1.6.1.tgz}
+
+  unconfig-core@7.4.1:
+    resolution: {integrity: sha1-V8vqbqGwZvg0UNeUNzVEsXjP6P0=, tarball: https://registry.npm.wps.cn/unconfig-core/download/unconfig-core-7.4.1.tgz}
+
+  unconfig@7.4.1:
+    resolution: {integrity: sha1-fkLF6c3++QuthNgMtJi77+8Qz9w=, tarball: https://registry.npm.wps.cn/unconfig/download/unconfig-7.4.1.tgz}
+
+  undici-types@7.16.0:
+    resolution: {integrity: sha1-/8zf82rqSITL/OmnUKBYAiT1ikY=, tarball: https://registry.npm.wps.cn/undici-types/download/undici-types-7.16.0.tgz}
+
+  unimport@5.5.0:
+    resolution: {integrity: sha1-A6T//NLjaUPrKMqbBlAWueugG3c=, tarball: https://registry.npm.wps.cn/unimport/download/unimport-5.5.0.tgz}
+    engines: {node: '>=18.12.0'}
+
+  unocss@66.5.10:
+    resolution: {integrity: sha1-Gja1TtmP4XWfTFPES2PdjoiCYEQ=, tarball: https://registry.npm.wps.cn/unocss/download/unocss-66.5.10.tgz}
+    engines: {node: '>=14'}
+    peerDependencies:
+      '@unocss/webpack': 66.5.10
+      vite: ^2.9.0 || ^3.0.0-0 || ^4.0.0 || ^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0
+    peerDependenciesMeta:
+      '@unocss/webpack':
+        optional: true
+      vite:
+        optional: true
+
+  unpipe@1.0.0:
+    resolution: {integrity: sha1-sr9O6FFKrmFltIF4KdIbLvSZBOw=, tarball: https://registry.npm.wps.cn/unpipe/download/unpipe-1.0.0.tgz}
+    engines: {node: '>= 0.8'}
+
+  unplugin-auto-import@20.3.0:
+    resolution: {integrity: sha1-pJR86lWysGQTsoqEd8sSDgO52zI=, tarball: https://registry.npm.wps.cn/unplugin-auto-import/download/unplugin-auto-import-20.3.0.tgz}
+    engines: {node: '>=14'}
+    peerDependencies:
+      '@nuxt/kit': ^4.0.0
+      '@vueuse/core': '*'
+    peerDependenciesMeta:
+      '@nuxt/kit':
+        optional: true
+      '@vueuse/core':
+        optional: true
+
+  unplugin-utils@0.3.1:
+    resolution: {integrity: sha1-7yhzZwpqKiG9LJ0xMHJXzIY6cJw=, tarball: https://registry.npm.wps.cn/unplugin-utils/download/unplugin-utils-0.3.1.tgz}
+    engines: {node: '>=20.19.0'}
+
+  unplugin-vue-components@30.0.0:
+    resolution: {integrity: sha1-wJcicjZPSlinkExU5dJit1zv0Ag=, tarball: https://registry.npm.wps.cn/unplugin-vue-components/download/unplugin-vue-components-30.0.0.tgz}
+    engines: {node: '>=14'}
+    peerDependencies:
+      '@babel/parser': ^7.15.8
+      '@nuxt/kit': ^3.2.2 || ^4.0.0
+      vue: 2 || 3
+    peerDependenciesMeta:
+      '@babel/parser':
+        optional: true
+      '@nuxt/kit':
+        optional: true
+
+  unplugin@2.3.11:
+    resolution: {integrity: sha1-QR4CDdK6kOL74ee9Y6WjmebuO1Q=, tarball: https://registry.npm.wps.cn/unplugin/download/unplugin-2.3.11.tgz}
+    engines: {node: '>=18.12.0'}
+
+  vary@1.1.2:
+    resolution: {integrity: sha1-IpnwLG3tMNSllhsLn3RSShj2NPw=, tarball: https://registry.npm.wps.cn/vary/download/vary-1.1.2.tgz}
+    engines: {node: '>= 0.8'}
+
+  vite@7.2.7:
+    resolution: {integrity: sha1-B4mkwyBggWmfNKnsyi3aWUoHR44=, tarball: https://registry.npm.wps.cn/vite/download/vite-7.2.7.tgz}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      '@types/node': ^20.19.0 || >=22.12.0
+      jiti: '>=1.21.0'
+      less: ^4.0.0
+      lightningcss: ^1.21.0
+      sass: ^1.70.0
+      sass-embedded: ^1.70.0
+      stylus: '>=0.54.8'
+      sugarss: ^5.0.0
+      terser: ^5.16.0
+      tsx: ^4.8.1
+      yaml: ^2.4.2
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      jiti:
+        optional: true
+      less:
+        optional: true
+      lightningcss:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+      stylus:
+        optional: true
+      sugarss:
+        optional: true
+      terser:
+        optional: true
+      tsx:
+        optional: true
+      yaml:
+        optional: true
+
+  vscode-uri@3.1.0:
+    resolution: {integrity: sha1-3QnsWmaji1w//8d0AVcTSW0U4Jw=, tarball: https://registry.npm.wps.cn/vscode-uri/download/vscode-uri-3.1.0.tgz}
+
+  vue-demi@0.14.10:
+    resolution: {integrity: sha1-r8eN49b54Rv3jFXoUQ7hKBRSLwQ=, tarball: https://registry.npm.wps.cn/vue-demi/download/vue-demi-0.14.10.tgz}
+    engines: {node: '>=12'}
+    hasBin: true
+    peerDependencies:
+      '@vue/composition-api': ^1.0.0-rc.1
+      vue: ^3.0.0-0 || ^2.6.0
+    peerDependenciesMeta:
+      '@vue/composition-api':
+        optional: true
+
+  vue-flow-layout@0.2.0:
+    resolution: {integrity: sha1-PqTjiKIT8j1GU7RSVbdbdgcBzSM=, tarball: https://registry.npm.wps.cn/vue-flow-layout/download/vue-flow-layout-0.2.0.tgz}
+
+  vue-router@4.6.3:
+    resolution: {integrity: sha1-UqQKIxuRCAZDioIDwGWkEf0/H6o=, tarball: https://registry.npm.wps.cn/vue-router/download/vue-router-4.6.3.tgz}
+    peerDependencies:
+      vue: ^3.5.0
+
+  vue-tsc@3.1.5:
+    resolution: {integrity: sha1-nyus5cMr6UN4CuSnopgymyd35xE=, tarball: https://registry.npm.wps.cn/vue-tsc/download/vue-tsc-3.1.5.tgz}
+    hasBin: true
+    peerDependencies:
+      typescript: '>=5.0.0'
+
+  vue@3.5.25:
+    resolution: {integrity: sha1-totQkrYXxXoKNujmQP0sCaoqN00=, tarball: https://registry.npm.wps.cn/vue/download/vue-3.5.25.tgz}
+    peerDependencies:
+      typescript: '*'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
+  webpack-virtual-modules@0.6.2:
+    resolution: {integrity: sha1-BX+qkGXIrPSPJMtXrA53c5q5p+g=, tarball: https://registry.npm.wps.cn/webpack-virtual-modules/download/webpack-virtual-modules-0.6.2.tgz}
+
+snapshots:
+
+  '@antfu/install-pkg@1.1.0':
+    dependencies:
+      package-manager-detector: 1.6.0
+      tinyexec: 1.0.2
+
+  '@babel/code-frame@7.27.1':
+    dependencies:
+      '@babel/helper-validator-identifier': 7.28.5
+      js-tokens: 4.0.0
+      picocolors: 1.1.1
+
+  '@babel/generator@7.28.5':
+    dependencies:
+      '@babel/parser': 7.28.5
+      '@babel/types': 7.28.5
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
+      jsesc: 3.1.0
+
+  '@babel/helper-string-parser@7.27.1': {}
+
+  '@babel/helper-validator-identifier@7.28.5': {}
+
+  '@babel/parser@7.27.7':
+    dependencies:
+      '@babel/types': 7.28.5
+
+  '@babel/parser@7.28.5':
+    dependencies:
+      '@babel/types': 7.28.5
+
+  '@babel/template@7.27.2':
+    dependencies:
+      '@babel/code-frame': 7.27.1
+      '@babel/parser': 7.27.7
+      '@babel/types': 7.28.5
+
+  '@babel/traverse@7.27.7':
+    dependencies:
+      '@babel/code-frame': 7.27.1
+      '@babel/generator': 7.28.5
+      '@babel/parser': 7.27.7
+      '@babel/template': 7.27.2
+      '@babel/types': 7.28.5
+      debug: 4.4.3
+      globals: 11.12.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@babel/types@7.28.5':
+    dependencies:
+      '@babel/helper-string-parser': 7.27.1
+      '@babel/helper-validator-identifier': 7.28.5
+
+  '@ctrl/tinycolor@3.6.1': {}
+
+  '@element-plus/icons-vue@2.3.2(vue@3.5.25(typescript@5.6.3))':
+    dependencies:
+      vue: 3.5.25(typescript@5.6.3)
+
+  '@floating-ui/core@1.7.3':
+    dependencies:
+      '@floating-ui/utils': 0.2.10
+
+  '@floating-ui/dom@1.7.4':
+    dependencies:
+      '@floating-ui/core': 1.7.3
+      '@floating-ui/utils': 0.2.10
+
+  '@floating-ui/utils@0.2.10': {}
+
+  '@hapi/bourne@3.0.0': {}
+
+  '@iconify/types@2.0.0': {}
+
+  '@iconify/utils@3.1.0':
+    dependencies:
+      '@antfu/install-pkg': 1.1.0
+      '@iconify/types': 2.0.0
+      mlly: 1.8.0
+
+  '@jridgewell/gen-mapping@0.3.13':
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/trace-mapping': 0.3.31
+
+  '@jridgewell/remapping@2.3.5':
+    dependencies:
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
+
+  '@jridgewell/resolve-uri@3.1.2': {}
+
+  '@jridgewell/sourcemap-codec@1.5.5': {}
+
+  '@jridgewell/trace-mapping@0.3.31':
+    dependencies:
+      '@jridgewell/resolve-uri': 3.1.2
+      '@jridgewell/sourcemap-codec': 1.5.5
+
+  '@koa/router@15.0.0':
+    dependencies:
+      debug: 4.4.3
+      http-errors: 2.0.1
+      koa-compose: 4.1.0
+      path-to-regexp: 8.3.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@parcel/watcher-android-arm64@2.5.1':
+    optional: true
+
+  '@parcel/watcher-darwin-arm64@2.5.1':
+    optional: true
+
+  '@parcel/watcher-darwin-x64@2.5.1':
+    optional: true
+
+  '@parcel/watcher-freebsd-x64@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-arm-glibc@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-arm-musl@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-arm64-glibc@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-arm64-musl@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-x64-glibc@2.5.1':
+    optional: true
+
+  '@parcel/watcher-linux-x64-musl@2.5.1':
+    optional: true
+
+  '@parcel/watcher-win32-arm64@2.5.1':
+    optional: true
+
+  '@parcel/watcher-win32-ia32@2.5.1':
+    optional: true
+
+  '@parcel/watcher-win32-x64@2.5.1':
+    optional: true
+
+  '@parcel/watcher@2.5.1':
+    dependencies:
+      detect-libc: 1.0.3
+      is-glob: 4.0.3
+      micromatch: 4.0.8
+      node-addon-api: 7.1.1
+    optionalDependencies:
+      '@parcel/watcher-android-arm64': 2.5.1
+      '@parcel/watcher-darwin-arm64': 2.5.1
+      '@parcel/watcher-darwin-x64': 2.5.1
+      '@parcel/watcher-freebsd-x64': 2.5.1
+      '@parcel/watcher-linux-arm-glibc': 2.5.1
+      '@parcel/watcher-linux-arm-musl': 2.5.1
+      '@parcel/watcher-linux-arm64-glibc': 2.5.1
+      '@parcel/watcher-linux-arm64-musl': 2.5.1
+      '@parcel/watcher-linux-x64-glibc': 2.5.1
+      '@parcel/watcher-linux-x64-musl': 2.5.1
+      '@parcel/watcher-win32-arm64': 2.5.1
+      '@parcel/watcher-win32-ia32': 2.5.1
+      '@parcel/watcher-win32-x64': 2.5.1
+    optional: true
+
+  '@polka/url@1.0.0-next.29': {}
+
+  '@quansync/fs@0.1.6':
+    dependencies:
+      quansync: 0.3.0
+
+  '@rollup/rollup-android-arm-eabi@4.53.3':
+    optional: true
+
+  '@rollup/rollup-android-arm64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-darwin-arm64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-darwin-x64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-freebsd-arm64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-freebsd-x64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-arm-gnueabihf@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-arm-musleabihf@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-arm64-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-arm64-musl@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-ppc64-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-riscv64-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-riscv64-musl@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-s390x-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-x64-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-linux-x64-musl@4.53.3':
+    optional: true
+
+  '@rollup/rollup-openharmony-arm64@4.53.3':
+    optional: true
+
+  '@rollup/rollup-win32-arm64-msvc@4.53.3':
+    optional: true
+
+  '@rollup/rollup-win32-ia32-msvc@4.53.3':
+    optional: true
+
+  '@rollup/rollup-win32-x64-gnu@4.53.3':
+    optional: true
+
+  '@rollup/rollup-win32-x64-msvc@4.53.3':
+    optional: true
+
+  '@sxzz/popperjs-es@2.11.7': {}
+
+  '@types/accepts@1.3.7':
+    dependencies:
+      '@types/node': 24.10.3
+
+  '@types/body-parser@1.19.6':
+    dependencies:
+      '@types/connect': 3.4.38
+      '@types/node': 24.10.3
+
+  '@types/connect@3.4.38':
+    dependencies:
+      '@types/node': 24.10.3
+
+  '@types/content-disposition@0.5.9': {}
+
+  '@types/cookies@0.9.2':
+    dependencies:
+      '@types/connect': 3.4.38
+      '@types/express': 5.0.6
+      '@types/keygrip': 1.0.6
+      '@types/node': 24.10.3
+
+  '@types/estree@1.0.8': {}
+
+  '@types/express-serve-static-core@5.1.0':
+    dependencies:
+      '@types/node': 24.10.3
+      '@types/qs': 6.14.0
+      '@types/range-parser': 1.2.7
+      '@types/send': 1.2.1
+
+  '@types/express@5.0.6':
+    dependencies:
+      '@types/body-parser': 1.19.6
+      '@types/express-serve-static-core': 5.1.0
+      '@types/serve-static': 2.2.0
+
+  '@types/http-assert@1.5.6': {}
+
+  '@types/http-errors@2.0.5': {}
+
+  '@types/keygrip@1.0.6': {}
+
+  '@types/koa-bodyparser@4.3.13':
+    dependencies:
+      '@types/koa': 3.0.1
+
+  '@types/koa-compose@3.2.9':
+    dependencies:
+      '@types/koa': 3.0.1
+
+  '@types/koa-send@4.1.6':
+    dependencies:
+      '@types/koa': 3.0.1
+
+  '@types/koa-static@4.0.4':
+    dependencies:
+      '@types/koa': 3.0.1
+      '@types/koa-send': 4.1.6
+
+  '@types/koa@3.0.1':
+    dependencies:
+      '@types/accepts': 1.3.7
+      '@types/content-disposition': 0.5.9
+      '@types/cookies': 0.9.2
+      '@types/http-assert': 1.5.6
+      '@types/http-errors': 2.0.5
+      '@types/keygrip': 1.0.6
+      '@types/koa-compose': 3.2.9
+      '@types/node': 24.10.3
+
+  '@types/koa__cors@5.0.1':
+    dependencies:
+      '@types/koa': 3.0.1
+
+  '@types/koa__router@12.0.5':
+    dependencies:
+      '@types/koa': 3.0.1
+
+  '@types/linkify-it@5.0.0': {}
+
+  '@types/lodash-es@4.17.12':
+    dependencies:
+      '@types/lodash': 4.17.21
+
+  '@types/lodash@4.17.21': {}
+
+  '@types/markdown-it@14.1.2':
+    dependencies:
+      '@types/linkify-it': 5.0.0
+      '@types/mdurl': 2.0.0
+
+  '@types/mdurl@2.0.0': {}
+
+  '@types/node-schedule@2.1.8':
+    dependencies:
+      '@types/node': 24.10.3
+
+  '@types/node@24.10.3':
+    dependencies:
+      undici-types: 7.16.0
+
+  '@types/qs@6.14.0': {}
+
+  '@types/range-parser@1.2.7': {}
+
+  '@types/send@1.2.1':
+    dependencies:
+      '@types/node': 24.10.3
+
+  '@types/serve-static@2.2.0':
+    dependencies:
+      '@types/http-errors': 2.0.5
+      '@types/node': 24.10.3
+
+  '@types/validator@13.15.10': {}
+
+  '@types/web-bluetooth@0.0.16': {}
+
+  '@unocss/astro@66.5.10(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/reset': 66.5.10
+      '@unocss/vite': 66.5.10(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))
+    optionalDependencies:
+      vite: 7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)
+
+  '@unocss/cli@66.5.10':
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      '@unocss/config': 66.5.10
+      '@unocss/core': 66.5.10
+      '@unocss/preset-uno': 66.5.10
+      cac: 6.7.14
+      chokidar: 3.6.0
+      colorette: 2.0.20
+      consola: 3.4.2
+      magic-string: 0.30.21
+      pathe: 2.0.3
+      perfect-debounce: 1.0.0
+      tinyglobby: 0.2.15
+      unplugin-utils: 0.3.1
+
+  '@unocss/config@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      unconfig: 7.4.1
+
+  '@unocss/core@66.5.10': {}
+
+  '@unocss/extractor-arbitrary-variants@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+
+  '@unocss/inspector@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+      colorette: 2.0.20
+      gzip-size: 6.0.0
+      sirv: 3.0.2
+      vue-flow-layout: 0.2.0
+
+  '@unocss/postcss@66.5.10(postcss@8.5.6)':
+    dependencies:
+      '@unocss/config': 66.5.10
+      '@unocss/core': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+      css-tree: 3.1.0
+      postcss: 8.5.6
+      tinyglobby: 0.2.15
+
+  '@unocss/preset-attributify@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+
+  '@unocss/preset-icons@66.5.10':
+    dependencies:
+      '@iconify/utils': 3.1.0
+      '@unocss/core': 66.5.10
+      ofetch: 1.5.1
+
+  '@unocss/preset-mini@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/extractor-arbitrary-variants': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+
+  '@unocss/preset-tagify@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+
+  '@unocss/preset-typography@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+
+  '@unocss/preset-uno@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/preset-wind3': 66.5.10
+
+  '@unocss/preset-web-fonts@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      ofetch: 1.5.1
+
+  '@unocss/preset-wind3@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/preset-mini': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+
+  '@unocss/preset-wind4@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/extractor-arbitrary-variants': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+
+  '@unocss/preset-wind@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/preset-wind3': 66.5.10
+
+  '@unocss/reset@66.5.10': {}
+
+  '@unocss/rule-utils@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      magic-string: 0.30.21
+
+  '@unocss/transformer-attributify-jsx@66.5.10':
+    dependencies:
+      '@babel/parser': 7.27.7
+      '@babel/traverse': 7.27.7
+      '@unocss/core': 66.5.10
+    transitivePeerDependencies:
+      - supports-color
+
+  '@unocss/transformer-compile-class@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+
+  '@unocss/transformer-directives@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+      '@unocss/rule-utils': 66.5.10
+      css-tree: 3.1.0
+
+  '@unocss/transformer-variant-group@66.5.10':
+    dependencies:
+      '@unocss/core': 66.5.10
+
+  '@unocss/vite@66.5.10(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))':
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      '@unocss/config': 66.5.10
+      '@unocss/core': 66.5.10
+      '@unocss/inspector': 66.5.10
+      chokidar: 3.6.0
+      magic-string: 0.30.21
+      pathe: 2.0.3
+      tinyglobby: 0.2.15
+      unplugin-utils: 0.3.1
+      vite: 7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)
+
+  '@vitejs/plugin-vue@5.2.4(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))(vue@3.5.25(typescript@5.6.3))':
+    dependencies:
+      vite: 7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)
+      vue: 3.5.25(typescript@5.6.3)
+
+  '@volar/language-core@2.4.23':
+    dependencies:
+      '@volar/source-map': 2.4.23
+
+  '@volar/source-map@2.4.23': {}
+
+  '@volar/typescript@2.4.23':
+    dependencies:
+      '@volar/language-core': 2.4.23
+      path-browserify: 1.0.1
+      vscode-uri: 3.1.0
+
+  '@vue/compiler-core@3.5.25':
+    dependencies:
+      '@babel/parser': 7.28.5
+      '@vue/shared': 3.5.25
+      entities: 4.5.0
+      estree-walker: 2.0.2
+      source-map-js: 1.2.1
+
+  '@vue/compiler-dom@3.5.25':
+    dependencies:
+      '@vue/compiler-core': 3.5.25
+      '@vue/shared': 3.5.25
+
+  '@vue/compiler-sfc@3.5.25':
+    dependencies:
+      '@babel/parser': 7.28.5
+      '@vue/compiler-core': 3.5.25
+      '@vue/compiler-dom': 3.5.25
+      '@vue/compiler-ssr': 3.5.25
+      '@vue/shared': 3.5.25
+      estree-walker: 2.0.2
+      magic-string: 0.30.21
+      postcss: 8.5.6
+      source-map-js: 1.2.1
+
+  '@vue/compiler-ssr@3.5.25':
+    dependencies:
+      '@vue/compiler-dom': 3.5.25
+      '@vue/shared': 3.5.25
+
+  '@vue/devtools-api@6.6.4': {}
+
+  '@vue/language-core@3.1.5(typescript@5.6.3)':
+    dependencies:
+      '@volar/language-core': 2.4.23
+      '@vue/compiler-dom': 3.5.25
+      '@vue/shared': 3.5.25
+      alien-signals: 3.1.0
+      muggle-string: 0.4.1
+      path-browserify: 1.0.1
+      picomatch: 4.0.3
+    optionalDependencies:
+      typescript: 5.6.3
+
+  '@vue/reactivity@3.5.25':
+    dependencies:
+      '@vue/shared': 3.5.25
+
+  '@vue/runtime-core@3.5.25':
+    dependencies:
+      '@vue/reactivity': 3.5.25
+      '@vue/shared': 3.5.25
+
+  '@vue/runtime-dom@3.5.25':
+    dependencies:
+      '@vue/reactivity': 3.5.25
+      '@vue/runtime-core': 3.5.25
+      '@vue/shared': 3.5.25
+      csstype: 3.2.3
+
+  '@vue/server-renderer@3.5.25(vue@3.5.25(typescript@5.6.3))':
+    dependencies:
+      '@vue/compiler-ssr': 3.5.25
+      '@vue/shared': 3.5.25
+      vue: 3.5.25(typescript@5.6.3)
+
+  '@vue/shared@3.5.25': {}
+
+  '@vueuse/core@9.13.0(vue@3.5.25(typescript@5.6.3))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.16
+      '@vueuse/metadata': 9.13.0
+      '@vueuse/shared': 9.13.0(vue@3.5.25(typescript@5.6.3))
+      vue-demi: 0.14.10(vue@3.5.25(typescript@5.6.3))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
+
+  '@vueuse/metadata@9.13.0': {}
+
+  '@vueuse/shared@9.13.0(vue@3.5.25(typescript@5.6.3))':
+    dependencies:
+      vue-demi: 0.14.10(vue@3.5.25(typescript@5.6.3))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
+
+  accepts@1.3.8:
+    dependencies:
+      mime-types: 2.1.35
+      negotiator: 0.6.3
+
+  acorn@8.15.0: {}
+
+  alien-signals@3.1.0: {}
+
+  anymatch@3.1.3:
+    dependencies:
+      normalize-path: 3.0.0
+      picomatch: 2.3.1
+
+  argparse@2.0.1: {}
+
+  async-validator@4.2.5: {}
+
+  asynckit@0.4.0: {}
+
+  axios@1.13.2:
+    dependencies:
+      follow-redirects: 1.15.11
+      form-data: 4.0.5
+      proxy-from-env: 1.1.0
+    transitivePeerDependencies:
+      - debug
+
+  binary-extensions@2.3.0: {}
+
+  braces@3.0.3:
+    dependencies:
+      fill-range: 7.1.1
+
+  bytes@3.1.2: {}
+
+  cac@6.7.14: {}
+
+  call-bind-apply-helpers@1.0.2:
+    dependencies:
+      es-errors: 1.3.0
+      function-bind: 1.1.2
+
+  call-bound@1.0.4:
+    dependencies:
+      call-bind-apply-helpers: 1.0.2
+      get-intrinsic: 1.3.0
+
+  chokidar@3.6.0:
+    dependencies:
+      anymatch: 3.1.3
+      braces: 3.0.3
+      glob-parent: 5.1.2
+      is-binary-path: 2.1.0
+      is-glob: 4.0.3
+      normalize-path: 3.0.0
+      readdirp: 3.6.0
+    optionalDependencies:
+      fsevents: 2.3.3
+
+  chokidar@4.0.3:
+    dependencies:
+      readdirp: 4.1.2
+
+  co-body@6.2.0:
+    dependencies:
+      '@hapi/bourne': 3.0.0
+      inflation: 2.1.0
+      qs: 6.14.0
+      raw-body: 2.5.3
+      type-is: 1.6.18
+
+  colorette@2.0.20: {}
+
+  combined-stream@1.0.8:
+    dependencies:
+      delayed-stream: 1.0.0
+
+  confbox@0.1.8: {}
+
+  confbox@0.2.2: {}
+
+  consola@3.4.2: {}
+
+  content-disposition@0.5.4:
+    dependencies:
+      safe-buffer: 5.2.1
+
+  content-type@1.0.5: {}
+
+  cookies@0.9.1:
+    dependencies:
+      depd: 2.0.0
+      keygrip: 1.1.0
+
+  copy-to@2.0.1: {}
+
+  cron-parser@4.9.0:
+    dependencies:
+      luxon: 3.7.2
+
+  css-tree@3.1.0:
+    dependencies:
+      mdn-data: 2.12.2
+      source-map-js: 1.2.1
+
+  csstype@3.2.3: {}
+
+  dayjs@1.11.19: {}
+
+  debug@3.2.7:
+    dependencies:
+      ms: 2.1.3
+
+  debug@4.4.3:
+    dependencies:
+      ms: 2.1.3
+
+  deep-equal@1.0.1: {}
+
+  defu@6.1.4: {}
+
+  delayed-stream@1.0.0: {}
+
+  delegates@1.0.0: {}
+
+  depd@1.1.2: {}
+
+  depd@2.0.0: {}
+
+  destr@2.0.5: {}
+
+  destroy@1.2.0: {}
+
+  detect-libc@1.0.3:
+    optional: true
+
+  dotenv@17.2.3: {}
+
+  dunder-proto@1.0.1:
+    dependencies:
+      call-bind-apply-helpers: 1.0.2
+      es-errors: 1.3.0
+      gopd: 1.2.0
+
+  duplexer@0.1.2: {}
+
+  ee-first@1.1.1: {}
+
+  element-plus@2.11.9(vue@3.5.25(typescript@5.6.3)):
+    dependencies:
+      '@ctrl/tinycolor': 3.6.1
+      '@element-plus/icons-vue': 2.3.2(vue@3.5.25(typescript@5.6.3))
+      '@floating-ui/dom': 1.7.4
+      '@popperjs/core': '@sxzz/popperjs-es@2.11.7'
+      '@types/lodash': 4.17.21
+      '@types/lodash-es': 4.17.12
+      '@vueuse/core': 9.13.0(vue@3.5.25(typescript@5.6.3))
+      async-validator: 4.2.5
+      dayjs: 1.11.19
+      lodash: 4.17.21
+      lodash-es: 4.17.21
+      lodash-unified: 1.0.3(@types/lodash-es@4.17.12)(lodash-es@4.17.21)(lodash@4.17.21)
+      memoize-one: 6.0.0
+      normalize-wheel-es: 1.2.0
+      vue: 3.5.25(typescript@5.6.3)
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+
+  encodeurl@2.0.0: {}
+
+  entities@4.5.0: {}
+
+  es-define-property@1.0.1: {}
+
+  es-errors@1.3.0: {}
+
+  es-object-atoms@1.1.1:
+    dependencies:
+      es-errors: 1.3.0
+
+  es-set-tostringtag@2.1.0:
+    dependencies:
+      es-errors: 1.3.0
+      get-intrinsic: 1.3.0
+      has-tostringtag: 1.0.2
+      hasown: 2.0.2
+
+  esbuild@0.27.1: {}
+
+  escape-html@1.0.3: {}
+
+  escape-string-regexp@5.0.0: {}
+
+  estree-walker@2.0.2: {}
+
+  estree-walker@3.0.3:
+    dependencies:
+      '@types/estree': 1.0.8
+
+  exsolve@1.0.8: {}
+
+  fdir@6.5.0(picomatch@4.0.3):
+    optionalDependencies:
+      picomatch: 4.0.3
+
+  fill-range@7.1.1:
+    dependencies:
+      to-regex-range: 5.0.1
+
+  follow-redirects@1.15.11: {}
+
+  form-data@4.0.5:
+    dependencies:
+      asynckit: 0.4.0
+      combined-stream: 1.0.8
+      es-set-tostringtag: 2.1.0
+      hasown: 2.0.2
+      mime-types: 2.1.35
+
+  fresh@0.5.2: {}
+
+  fsevents@2.3.3:
+    optional: true
+
+  function-bind@1.1.2: {}
+
+  get-intrinsic@1.3.0:
+    dependencies:
+      call-bind-apply-helpers: 1.0.2
+      es-define-property: 1.0.1
+      es-errors: 1.3.0
+      es-object-atoms: 1.1.1
+      function-bind: 1.1.2
+      get-proto: 1.0.1
+      gopd: 1.2.0
+      has-symbols: 1.1.0
+      hasown: 2.0.2
+      math-intrinsics: 1.1.0
+
+  get-proto@1.0.1:
+    dependencies:
+      dunder-proto: 1.0.1
+      es-object-atoms: 1.1.1
+
+  get-tsconfig@4.13.0:
+    dependencies:
+      resolve-pkg-maps: 1.0.0
+
+  glob-parent@5.1.2:
+    dependencies:
+      is-glob: 4.0.3
+
+  globals@11.12.0: {}
+
+  gopd@1.2.0: {}
+
+  gzip-size@6.0.0:
+    dependencies:
+      duplexer: 0.1.2
+
+  has-symbols@1.1.0: {}
+
+  has-tostringtag@1.0.2:
+    dependencies:
+      has-symbols: 1.1.0
+
+  hasown@2.0.2:
+    dependencies:
+      function-bind: 1.1.2
+
+  http-assert@1.5.0:
+    dependencies:
+      deep-equal: 1.0.1
+      http-errors: 1.8.1
+
+  http-errors@1.6.3:
+    dependencies:
+      depd: 1.1.2
+      inherits: 2.0.3
+      setprototypeof: 1.1.0
+      statuses: 1.5.0
+
+  http-errors@1.8.1:
+    dependencies:
+      depd: 1.1.2
+      inherits: 2.0.4
+      setprototypeof: 1.2.0
+      statuses: 1.5.0
+      toidentifier: 1.0.1
+
+  http-errors@2.0.1:
+    dependencies:
+      depd: 2.0.0
+      inherits: 2.0.4
+      setprototypeof: 1.2.0
+      statuses: 2.0.2
+      toidentifier: 1.0.1
+
+  iconv-lite@0.4.24:
+    dependencies:
+      safer-buffer: 2.1.2
+
+  immutable@5.1.4: {}
+
+  inflation@2.1.0: {}
+
+  inherits@2.0.3: {}
+
+  inherits@2.0.4: {}
+
+  is-binary-path@2.1.0:
+    dependencies:
+      binary-extensions: 2.3.0
+
+  is-extglob@2.1.1: {}
+
+  is-glob@4.0.3:
+    dependencies:
+      is-extglob: 2.1.1
+
+  is-number@7.0.0: {}
+
+  jiti@2.6.1: {}
+
+  js-tokens@4.0.0: {}
+
+  js-tokens@9.0.1: {}
+
+  jsesc@3.1.0: {}
+
+  keygrip@1.1.0:
+    dependencies:
+      tsscmp: 1.0.6
+
+  koa-bodyparser@4.4.1:
+    dependencies:
+      co-body: 6.2.0
+      copy-to: 2.0.1
+      type-is: 1.6.18
+
+  koa-compose@4.1.0: {}
+
+  koa-send@5.0.1:
+    dependencies:
+      debug: 4.4.3
+      http-errors: 1.8.1
+      resolve-path: 1.4.0
+    transitivePeerDependencies:
+      - supports-color
+
+  koa-static@5.0.0:
+    dependencies:
+      debug: 3.2.7
+      koa-send: 5.0.1
+    transitivePeerDependencies:
+      - supports-color
+
+  koa@3.1.1:
+    dependencies:
+      accepts: 1.3.8
+      content-disposition: 0.5.4
+      content-type: 1.0.5
+      cookies: 0.9.1
+      delegates: 1.0.0
+      destroy: 1.2.0
+      encodeurl: 2.0.0
+      escape-html: 1.0.3
+      fresh: 0.5.2
+      http-assert: 1.5.0
+      http-errors: 2.0.1
+      koa-compose: 4.1.0
+      mime-types: 3.0.2
+      on-finished: 2.4.1
+      parseurl: 1.3.3
+      statuses: 2.0.2
+      type-is: 2.0.1
+      vary: 1.1.2
+
+  linkify-it@5.0.0:
+    dependencies:
+      uc.micro: 2.1.0
+
+  local-pkg@1.1.2:
+    dependencies:
+      mlly: 1.8.0
+      pkg-types: 2.3.0
+      quansync: 0.2.11
+
+  lodash-es@4.17.21: {}
+
+  lodash-unified@1.0.3(@types/lodash-es@4.17.12)(lodash-es@4.17.21)(lodash@4.17.21):
+    dependencies:
+      '@types/lodash-es': 4.17.12
+      lodash: 4.17.21
+      lodash-es: 4.17.21
+
+  lodash@4.17.21: {}
+
+  long-timeout@0.1.1: {}
+
+  lowdb@7.0.1:
+    dependencies:
+      steno: 4.0.2
+
+  luxon@3.7.2: {}
+
+  magic-string@0.30.21:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.5.5
+
+  markdown-it@14.1.0:
+    dependencies:
+      argparse: 2.0.1
+      entities: 4.5.0
+      linkify-it: 5.0.0
+      mdurl: 2.0.0
+      punycode.js: 2.3.1
+      uc.micro: 2.1.0
+
+  math-intrinsics@1.1.0: {}
+
+  mdn-data@2.12.2: {}
+
+  mdurl@2.0.0: {}
+
+  media-typer@0.3.0: {}
+
+  media-typer@1.1.0: {}
+
+  memoize-one@6.0.0: {}
+
+  micromatch@4.0.8:
+    dependencies:
+      braces: 3.0.3
+      picomatch: 2.3.1
+    optional: true
+
+  mime-db@1.52.0: {}
+
+  mime-db@1.54.0: {}
+
+  mime-types@2.1.35:
+    dependencies:
+      mime-db: 1.52.0
+
+  mime-types@3.0.2:
+    dependencies:
+      mime-db: 1.54.0
+
+  mlly@1.8.0:
+    dependencies:
+      acorn: 8.15.0
+      pathe: 2.0.3
+      pkg-types: 1.3.1
+      ufo: 1.6.1
+
+  mrmime@2.0.1: {}
+
+  ms@2.1.3: {}
+
+  muggle-string@0.4.1: {}
+
+  nanoid@3.3.11: {}
+
+  negotiator@0.6.3: {}
+
+  node-addon-api@7.1.1:
+    optional: true
+
+  node-fetch-native@1.6.7: {}
+
+  node-schedule@2.1.1:
+    dependencies:
+      cron-parser: 4.9.0
+      long-timeout: 0.1.1
+      sorted-array-functions: 1.3.0
+
+  normalize-path@3.0.0: {}
+
+  normalize-wheel-es@1.2.0: {}
+
+  object-inspect@1.13.4: {}
+
+  ofetch@1.5.1:
+    dependencies:
+      destr: 2.0.5
+      node-fetch-native: 1.6.7
+      ufo: 1.6.1
+
+  on-finished@2.4.1:
+    dependencies:
+      ee-first: 1.1.1
+
+  package-manager-detector@1.6.0: {}
+
+  parseurl@1.3.3: {}
+
+  path-browserify@1.0.1: {}
+
+  path-is-absolute@1.0.1: {}
+
+  path-to-regexp@8.3.0: {}
+
+  pathe@2.0.3: {}
+
+  perfect-debounce@1.0.0: {}
+
+  picocolors@1.1.1: {}
+
+  picomatch@2.3.1: {}
+
+  picomatch@4.0.3: {}
+
+  pkg-types@1.3.1:
+    dependencies:
+      confbox: 0.1.8
+      mlly: 1.8.0
+      pathe: 2.0.3
+
+  pkg-types@2.3.0:
+    dependencies:
+      confbox: 0.2.2
+      exsolve: 1.0.8
+      pathe: 2.0.3
+
+  postcss@8.5.6:
+    dependencies:
+      nanoid: 3.3.11
+      picocolors: 1.1.1
+      source-map-js: 1.2.1
+
+  proxy-from-env@1.1.0: {}
+
+  punycode.js@2.3.1: {}
+
+  qs@6.14.0:
+    dependencies:
+      side-channel: 1.1.0
+
+  quansync@0.2.11: {}
+
+  quansync@0.3.0: {}
+
+  raw-body@2.5.3:
+    dependencies:
+      bytes: 3.1.2
+      http-errors: 2.0.1
+      iconv-lite: 0.4.24
+      unpipe: 1.0.0
+
+  readdirp@3.6.0:
+    dependencies:
+      picomatch: 2.3.1
+
+  readdirp@4.1.2: {}
+
+  resolve-path@1.4.0:
+    dependencies:
+      http-errors: 1.6.3
+      path-is-absolute: 1.0.1
+
+  resolve-pkg-maps@1.0.0: {}
+
+  rollup@4.53.3:
+    dependencies:
+      '@types/estree': 1.0.8
+    optionalDependencies:
+      '@rollup/rollup-android-arm-eabi': 4.53.3
+      '@rollup/rollup-android-arm64': 4.53.3
+      '@rollup/rollup-darwin-arm64': 4.53.3
+      '@rollup/rollup-darwin-x64': 4.53.3
+      '@rollup/rollup-freebsd-arm64': 4.53.3
+      '@rollup/rollup-freebsd-x64': 4.53.3
+      '@rollup/rollup-linux-arm-gnueabihf': 4.53.3
+      '@rollup/rollup-linux-arm-musleabihf': 4.53.3
+      '@rollup/rollup-linux-arm64-gnu': 4.53.3
+      '@rollup/rollup-linux-arm64-musl': 4.53.3
+      '@rollup/rollup-linux-ppc64-gnu': 4.53.3
+      '@rollup/rollup-linux-riscv64-gnu': 4.53.3
+      '@rollup/rollup-linux-riscv64-musl': 4.53.3
+      '@rollup/rollup-linux-s390x-gnu': 4.53.3
+      '@rollup/rollup-linux-x64-gnu': 4.53.3
+      '@rollup/rollup-linux-x64-musl': 4.53.3
+      '@rollup/rollup-openharmony-arm64': 4.53.3
+      '@rollup/rollup-win32-arm64-msvc': 4.53.3
+      '@rollup/rollup-win32-ia32-msvc': 4.53.3
+      '@rollup/rollup-win32-x64-gnu': 4.53.3
+      '@rollup/rollup-win32-x64-msvc': 4.53.3
+      fsevents: 2.3.3
+
+  safe-buffer@5.2.1: {}
+
+  safer-buffer@2.1.2: {}
+
+  sass@1.95.1:
+    dependencies:
+      chokidar: 4.0.3
+      immutable: 5.1.4
+      source-map-js: 1.2.1
+    optionalDependencies:
+      '@parcel/watcher': 2.5.1
+
+  scule@1.3.0: {}
+
+  setprototypeof@1.1.0: {}
+
+  setprototypeof@1.2.0: {}
+
+  side-channel-list@1.0.0:
+    dependencies:
+      es-errors: 1.3.0
+      object-inspect: 1.13.4
+
+  side-channel-map@1.0.1:
+    dependencies:
+      call-bound: 1.0.4
+      es-errors: 1.3.0
+      get-intrinsic: 1.3.0
+      object-inspect: 1.13.4
+
+  side-channel-weakmap@1.0.2:
+    dependencies:
+      call-bound: 1.0.4
+      es-errors: 1.3.0
+      get-intrinsic: 1.3.0
+      object-inspect: 1.13.4
+      side-channel-map: 1.0.1
+
+  side-channel@1.1.0:
+    dependencies:
+      es-errors: 1.3.0
+      object-inspect: 1.13.4
+      side-channel-list: 1.0.0
+      side-channel-map: 1.0.1
+      side-channel-weakmap: 1.0.2
+
+  sirv@3.0.2:
+    dependencies:
+      '@polka/url': 1.0.0-next.29
+      mrmime: 2.0.1
+      totalist: 3.0.1
+
+  sorted-array-functions@1.3.0: {}
+
+  source-map-js@1.2.1: {}
+
+  statuses@1.5.0: {}
+
+  statuses@2.0.2: {}
+
+  steno@4.0.2: {}
+
+  strip-literal@3.1.0:
+    dependencies:
+      js-tokens: 9.0.1
+
+  tinyexec@1.0.2: {}
+
+  tinyglobby@0.2.15:
+    dependencies:
+      fdir: 6.5.0(picomatch@4.0.3)
+      picomatch: 4.0.3
+
+  to-regex-range@5.0.1:
+    dependencies:
+      is-number: 7.0.0
+
+  toidentifier@1.0.1: {}
+
+  totalist@3.0.1: {}
+
+  tsscmp@1.0.6: {}
+
+  tsx@4.21.0:
+    dependencies:
+      esbuild: 0.27.1
+      get-tsconfig: 4.13.0
+    optionalDependencies:
+      fsevents: 2.3.3
+
+  type-is@1.6.18:
+    dependencies:
+      media-typer: 0.3.0
+      mime-types: 2.1.35
+
+  type-is@2.0.1:
+    dependencies:
+      content-type: 1.0.5
+      media-typer: 1.1.0
+      mime-types: 3.0.2
+
+  typescript@5.6.3: {}
+
+  typescript@5.9.3: {}
+
+  uc.micro@2.1.0: {}
+
+  ufo@1.6.1: {}
+
+  unconfig-core@7.4.1:
+    dependencies:
+      '@quansync/fs': 0.1.6
+      quansync: 0.2.11
+
+  unconfig@7.4.1:
+    dependencies:
+      '@quansync/fs': 0.1.6
+      defu: 6.1.4
+      jiti: 2.6.1
+      quansync: 0.2.11
+      unconfig-core: 7.4.1
+
+  undici-types@7.16.0: {}
+
+  unimport@5.5.0:
+    dependencies:
+      acorn: 8.15.0
+      escape-string-regexp: 5.0.0
+      estree-walker: 3.0.3
+      local-pkg: 1.1.2
+      magic-string: 0.30.21
+      mlly: 1.8.0
+      pathe: 2.0.3
+      picomatch: 4.0.3
+      pkg-types: 2.3.0
+      scule: 1.3.0
+      strip-literal: 3.1.0
+      tinyglobby: 0.2.15
+      unplugin: 2.3.11
+      unplugin-utils: 0.3.1
+
+  unocss@66.5.10(postcss@8.5.6)(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)):
+    dependencies:
+      '@unocss/astro': 66.5.10(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))
+      '@unocss/cli': 66.5.10
+      '@unocss/core': 66.5.10
+      '@unocss/postcss': 66.5.10(postcss@8.5.6)
+      '@unocss/preset-attributify': 66.5.10
+      '@unocss/preset-icons': 66.5.10
+      '@unocss/preset-mini': 66.5.10
+      '@unocss/preset-tagify': 66.5.10
+      '@unocss/preset-typography': 66.5.10
+      '@unocss/preset-uno': 66.5.10
+      '@unocss/preset-web-fonts': 66.5.10
+      '@unocss/preset-wind': 66.5.10
+      '@unocss/preset-wind3': 66.5.10
+      '@unocss/preset-wind4': 66.5.10
+      '@unocss/transformer-attributify-jsx': 66.5.10
+      '@unocss/transformer-compile-class': 66.5.10
+      '@unocss/transformer-directives': 66.5.10
+      '@unocss/transformer-variant-group': 66.5.10
+      '@unocss/vite': 66.5.10(vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0))
+    optionalDependencies:
+      vite: 7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0)
+    transitivePeerDependencies:
+      - postcss
+      - supports-color
+
+  unpipe@1.0.0: {}
+
+  unplugin-auto-import@20.3.0(@vueuse/core@9.13.0(vue@3.5.25(typescript@5.6.3))):
+    dependencies:
+      local-pkg: 1.1.2
+      magic-string: 0.30.21
+      picomatch: 4.0.3
+      unimport: 5.5.0
+      unplugin: 2.3.11
+      unplugin-utils: 0.3.1
+    optionalDependencies:
+      '@vueuse/core': 9.13.0(vue@3.5.25(typescript@5.6.3))
+
+  unplugin-utils@0.3.1:
+    dependencies:
+      pathe: 2.0.3
+      picomatch: 4.0.3
+
+  unplugin-vue-components@30.0.0(@babel/parser@7.28.5)(vue@3.5.25(typescript@5.6.3)):
+    dependencies:
+      chokidar: 4.0.3
+      debug: 4.4.3
+      local-pkg: 1.1.2
+      magic-string: 0.30.21
+      mlly: 1.8.0
+      tinyglobby: 0.2.15
+      unplugin: 2.3.11
+      unplugin-utils: 0.3.1
+      vue: 3.5.25(typescript@5.6.3)
+    optionalDependencies:
+      '@babel/parser': 7.28.5
+    transitivePeerDependencies:
+      - supports-color
+
+  unplugin@2.3.11:
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      acorn: 8.15.0
+      picomatch: 4.0.3
+      webpack-virtual-modules: 0.6.2
+
+  vary@1.1.2: {}
+
+  vite@7.2.7(@types/node@24.10.3)(jiti@2.6.1)(sass@1.95.1)(tsx@4.21.0):
+    dependencies:
+      esbuild: 0.27.1
+      fdir: 6.5.0(picomatch@4.0.3)
+      picomatch: 4.0.3
+      postcss: 8.5.6
+      rollup: 4.53.3
+      tinyglobby: 0.2.15
+    optionalDependencies:
+      '@types/node': 24.10.3
+      fsevents: 2.3.3
+      jiti: 2.6.1
+      sass: 1.95.1
+      tsx: 4.21.0
+
+  vscode-uri@3.1.0: {}
+
+  vue-demi@0.14.10(vue@3.5.25(typescript@5.6.3)):
+    dependencies:
+      vue: 3.5.25(typescript@5.6.3)
+
+  vue-flow-layout@0.2.0: {}
+
+  vue-router@4.6.3(vue@3.5.25(typescript@5.6.3)):
+    dependencies:
+      '@vue/devtools-api': 6.6.4
+      vue: 3.5.25(typescript@5.6.3)
+
+  vue-tsc@3.1.5(typescript@5.6.3):
+    dependencies:
+      '@volar/typescript': 2.4.23
+      '@vue/language-core': 3.1.5(typescript@5.6.3)
+      typescript: 5.6.3
+
+  vue@3.5.25(typescript@5.6.3):
+    dependencies:
+      '@vue/compiler-dom': 3.5.25
+      '@vue/compiler-sfc': 3.5.25
+      '@vue/runtime-dom': 3.5.25
+      '@vue/server-renderer': 3.5.25(vue@3.5.25(typescript@5.6.3))
+      '@vue/shared': 3.5.25
+    optionalDependencies:
+      typescript: 5.6.3
+
+  webpack-virtual-modules@0.6.2: {}
